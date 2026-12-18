@@ -315,10 +315,10 @@
 <style>
 	.closed-badge {
 		margin-left: 0.375rem;
-		padding: 0 0.375rem;
+		padding: 0.0625rem 0.4375rem;
 		border-radius: 9999px;
-		background: #dc2626;
-		color: #fff;
+		background: rgb(255 59 48 / 0.16);
+		color: #ff3b30;
 		font-size: 0.7rem;
 		font-weight: 600;
 		vertical-align: middle;
@@ -341,51 +341,42 @@
 		justify-content: center;
 	}
 
+	/* The search field sits inside a glass panel, so it is a capsule fill, not more glass. */
 	.search-container {
 		width: 100%;
-		max-width: 600px;
 		position: relative;
-		background: var(--card-bg);
-		border-radius: 24px;
-		box-shadow:
-			inset 0 0 8px rgba(255 255 255 / 0.05),
-			0 4px 20px rgba(0 0 0 / 0.15);
-		backdrop-filter: blur(14px);
+		border-radius: 9999px;
+		background: var(--control-fill);
+		box-shadow: inset 0 1px 0 var(--glass-highlight);
 		transition:
-			transform 0.3s ease,
-			box-shadow 0.3s ease;
+			background-color 0.2s ease,
+			box-shadow 0.2s ease;
 		z-index: 1;
 
+		&:hover {
+			background: var(--control-fill-hover);
+		}
 		&:focus-within {
+			background: var(--control-fill-hover);
 			box-shadow:
-				inset 0 0 12px rgba(255 255 255 / 0.1),
-				0 4px 20px rgba(0 0 0 / 0.15);
+				inset 0 1px 0 var(--glass-highlight),
+				0 0 0 3px color-mix(in srgb, var(--accent) 45%, transparent);
 		}
 	}
 
 	.glass-input {
 		width: 100%;
-		padding: 0.75rem 3rem;
+		height: 3rem;
 		border: none;
 		border-radius: 9999px;
 		background: transparent;
 		color: var(--input-text);
-		font-size: 1.125rem;
-		outline-offset: 2px;
-		outline: 2px solid transparent;
-		transition:
-			color 0.3s ease,
-			outline 0.1s linear;
+		font-size: 1.0625rem;
+		outline: none;
 	}
 
 	.glass-input::placeholder {
 		color: var(--placeholder);
-		transition: color 0.3s ease;
-	}
-
-	.glass-input:focus {
-		color: var(--input-text);
-		outline: 2px solid var(--accent);
 	}
 
 	.search-icon {
@@ -394,7 +385,7 @@
 		color: var(--placeholder);
 		top: 50%;
 		transform: translateY(-50%);
-		transition: color 0.3s ease;
+		transition: color 0.2s ease;
 	}
 
 	.search-container:focus-within .search-icon {
@@ -410,15 +401,16 @@
 		display: flex;
 		align-items: center;
 		justify-content: center;
-		transition: color 0.3s ease;
+		transition: color 0.2s ease;
 		top: 50%;
 		transform: translateY(-50%);
 	}
 
 	.clear-button:hover {
-		color: var(--accent);
+		color: var(--text);
 	}
 
+	/* The results float above the panel, so they are their own glass layer. */
 	.suggestions-list {
 		position: absolute;
 		z-index: 50;
@@ -427,110 +419,108 @@
 		width: 100%;
 		max-height: 20rem;
 		overflow-y: auto;
-		border-radius: 1rem;
-		background: var(--glass-bg);
-		backdrop-filter: blur(16px);
-		border: 1px solid var(--muted-border);
-		box-shadow: 0 8px 32px rgba(0 0 0 / 0.2);
-		animation: fadeIn 0.25s ease forwards;
+		padding: 0.375rem;
+		border-radius: 24px;
+		background: var(--glass-thick);
+		backdrop-filter: var(--glass-blur);
+		-webkit-backdrop-filter: var(--glass-blur);
+		box-shadow:
+			inset 0 1px 0 var(--glass-highlight),
+			0 0 0 1px var(--separator),
+			0 24px 60px -16px var(--glass-shadow);
+		transform-origin: top center;
+		animation: popIn 0.28s cubic-bezier(0.34, 1.4, 0.64, 1) forwards;
 		scrollbar-width: thin;
-		scrollbar-color: rgba(255 255 255 / 0.3) transparent;
+		scrollbar-color: var(--separator) transparent;
 	}
 
+	/* Concentric with the list: 24px radius minus 6px padding. */
 	.suggestion-item {
-		margin: 0.25rem;
-		padding: 0.6rem 1.5rem;
+		padding: 0.625rem 1rem;
 		cursor: pointer;
-		border-radius: 0.9rem;
-		transition:
-			background-color 0.3s ease,
-			box-shadow 0.3s ease,
-			color 0.3s ease;
+		border-radius: 18px;
+		transition: background-color 0.15s ease;
 		color: var(--text);
-		font-weight: 500;
-		border: 1px solid rgba(0, 0, 0, 0);
 
 		&:hover,
 		&.active {
-			background-color: rgba(200, 200, 200, 0.3);
-			color: var(--text);
-			box-shadow: inset 0 0 8px rgba(255, 255, 255, 0.04);
-			border: 1px solid rgba(0, 0, 0, 0.15);
+			background-color: var(--control-fill-hover);
 		}
 	}
 
 	.station-name {
-		font-weight: 500;
+		font-weight: 600;
 	}
 
 	.station-branches {
-		font-weight: 300;
 		font-size: 0.8rem;
-		opacity: 0.75;
+		color: var(--secondary-text);
 	}
 
-	@keyframes fadeIn {
+	@keyframes popIn {
 		from {
 			opacity: 0;
-			transform: translateY(-5px);
+			transform: scale(0.96) translateY(-4px);
 		}
 		to {
 			opacity: 1;
-			transform: translateY(0);
+			transform: none;
 		}
 	}
 
 	.line-colors {
-		background: var(--glass-bg);
-		backdrop-filter: blur(16px);
-		border: 1px solid var(--muted-border);
-		padding: 0.1rem;
-		border-radius: 1rem;
 		display: flex;
 		gap: 0.25rem;
 	}
 
 	.btn-container {
 		display: inline-flex;
-		gap: 0.5rem;
-		padding: 0.3rem;
-		align-items: center;
+		padding: 0.25rem;
 		border-radius: 9999px;
-		background: var(--card-bg);
-		border: 1px solid var(--muted-border);
-		backdrop-filter: blur(12px) saturate(150%);
-		box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+		background: var(--control-fill);
+		box-shadow: inset 0 1px 0 var(--glass-highlight);
 	}
 
 	.location-btn {
+		display: inline-grid;
+		place-items: center;
+		width: 2.5rem;
+		height: 2.5rem;
 		border-radius: 9999px;
-		align-items: center;
+		color: var(--text);
 		cursor: pointer;
-		display: inline-flex;
-		gap: 0.5rem;
-		padding: 0.5rem;
-		transition: transform 0.15s ease;
+		transition:
+			background-color 0.2s ease,
+			transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
 
 		&:hover {
-			transform: scale(1.05);
-			background-color: var(--btn-hover-bg);
-		}
-
-		&:focus {
-			outline: none;
-			box-shadow:
-				0 0 0 2px var(--accent),
-				0 0 0 4px var(--accent);
-			background-color: var(--btn-hover-bg);
+			background-color: var(--control-fill-hover);
 		}
 
 		&:active {
-			transform: scale(0.95);
+			transform: scale(1.08);
 		}
 
 		svg {
-			width: 24px;
-			height: 24px;
+			width: 22px;
+			height: 22px;
+		}
+	}
+
+	@media (prefers-reduced-transparency: reduce) {
+		.suggestions-list {
+			background: var(--glass-solid);
+			backdrop-filter: none;
+			-webkit-backdrop-filter: none;
+		}
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		.suggestions-list {
+			animation: none;
+		}
+		.location-btn:active {
+			transform: none;
 		}
 	}
 </style>

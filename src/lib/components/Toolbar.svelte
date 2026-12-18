@@ -70,47 +70,48 @@
 </div>
 
 <style>
+	/* Controls inside a glass panel use a fill, not another layer of glass. */
 	#container {
 		display: inline-flex;
-		gap: 0.5rem;
+		gap: 0.25rem;
 		padding: 0.25rem;
 		align-items: center;
 		border-radius: 9999px;
-		background: var(--card-bg);
-		border: 1px solid var(--muted-border);
-		backdrop-filter: blur(12px) saturate(150%);
-		box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+		background: var(--control-fill);
+		box-shadow: inset 0 1px 0 var(--glass-highlight);
 	}
 
 	button {
+		display: inline-grid;
+		place-items: center;
+		width: 2.5rem;
+		height: 2.5rem;
 		border-radius: 9999px;
-		align-items: center;
+		color: var(--text);
 		cursor: pointer;
-		display: inline-flex;
-		gap: 0.5rem;
-		padding: 0.5rem;
-		transition: transform 0.15s ease;
+		transition:
+			background-color 0.2s ease,
+			transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
 
 		&:hover {
-			transform: scale(1.05);
-			background-color: var(--btn-hover-bg);
+			background-color: var(--control-fill-hover);
 		}
 
-		&:focus {
-			outline: none;
-			box-shadow:
-				0 0 0 2px var(--accent),
-				0 0 0 4px var(--accent);
-			background-color: var(--btn-hover-bg);
-		}
-
+		/* Glass controls swell slightly under the finger. */
 		&:active {
-			transform: scale(0.95);
+			transform: scale(1.08);
+			background-color: var(--control-fill-hover);
 		}
 
 		svg {
-			width: 24px;
-			height: 24px;
+			width: 22px;
+			height: 22px;
+		}
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		button:active {
+			transform: none;
 		}
 	}
 </style>

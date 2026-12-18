@@ -178,16 +178,21 @@
 <div class="container mx-auto space-y-6 p-4">
 	<section>
 		<h2 class="card-title">Favorites</h2>
-		<div id="favorites-card" class="card bg-base-200 p-4">
+		<div id="favorites-card" class="card">
 			{#if !favoritesLoaded}
 				<!-- Saved favorites load after mount; render nothing until then to avoid flashing the empty state. -->
 			{:else if favorites.length === 0}
-				<div class="text-center text-gray-500 italic" style="height: 100%; align-content: center;">
-					Add some favorites!
-				</div>
+				<p class="empty-state">Tap the bookmark on a station to keep it here.</p>
 			{:else}
-				<div class="relative">
-					<div class="overflow-x-auto" bind:this={favScroll} onscroll={handleScroll}>
+				<div>
+					<!-- Fade the edges with a mask rather than an overlay, so the glass behind shows through. -->
+					<div
+						class="favorites-scroll overflow-x-auto"
+						class:fade-left={showLeftFade}
+						class:fade-right={showRightFade}
+						bind:this={favScroll}
+						onscroll={handleScroll}
+					>
 						<div class="favorites-container flex flex-nowrap space-x-3 p-2">
 							{#each favorites as { staId, staNm, lines } (staId)}
 								<div animate:flip={{ duration: 300 }}>
@@ -202,13 +207,6 @@
 							{/each}
 						</div>
 					</div>
-
-					{#if showLeftFade}
-						<div class="left gradient" transition:fade={{ duration: 150 }}></div>
-					{/if}
-					{#if showRightFade}
-						<div class="right gradient" transition:fade={{ duration: 150 }}></div>
-					{/if}
 				</div>
 			{/if}
 		</div>
@@ -219,7 +217,7 @@
 			<h2 class="card-title">Arrivals</h2>
 			{#if trainData && !trainData.errNm}
 				<time
-					class="text-xs text-gray-400"
+					class="secondary-text text-xs"
 					title={new Date(trainData.tmst).toLocaleString()}
 					aria-label={`Last updated ${trainData.tmst}`}
 					in:fly={{ y: -10, duration: 200 }}
@@ -229,7 +227,7 @@
 			{/if}
 		</div>
 
-		<div class="arrivals-container card p-4 shadow-lg">
+		<div class="arrivals-container card">
 			<div class="mb-4 flex gap-3">
 				<div class="flex-grow">
 					<SearchBar
@@ -270,38 +268,43 @@
 							}}
 						/>
 					</div>
-					{#if closure}
-						<div class="station-alert closed" role="status">
-							<div class="font-bold">Station closed</div>
-							<div>{closure.headline}</div>
-							<p class="text-sm">{closure.description}</p>
-							{#if closure.url}
-								<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- external CTA page -->
-								<a class="text-sm underline" href={closure.url} target="_blank" rel="noopener">
-									More from the CTA
-								</a>
-							{/if}
-						</div>
-					{:else if trainData.errCd === '103'}
-						<!-- 103 "Invalid mapid": Train Tracker no longer knows the station, but no closure alert says why. -->
-						<div class="station-alert closed" role="status">
-							<div class="font-bold">No train tracking</div>
-							<p class="text-sm">CTA Train Tracker has no arrivals for this station. It may be closed.</p>
+					{#snippet alertLink(url: string | null)}
+						{#if url}
+							<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- external CTA page -->
+							<a class="alert-link" href={url} target="_blank" rel="noopener">More from the CTA ↗</a>
+						{/if}
+					{/snippet}
+					{#if closure || trainData.errCd === '103'}
+						<div class="glass-alert closed" role="status" in:fly={{ y: -8, duration: 300, easing: cubicOut }}>
+							<span class="alert-icon" aria-hidden="true">!</span>
+							<div class="alert-content">
+								{#if closure}
+									<div class="alert-eyebrow">Station closed</div>
+									<div class="alert-headline">{closure.headline}</div>
+									<p class="alert-body">{closure.description}</p>
+									{@render alertLink(closure.url)}
+								{:else}
+									<!-- 103 "Invalid mapid": Train Tracker no longer knows the station, but no closure alert says why. -->
+									<div class="alert-eyebrow">No train tracking</div>
+									<p class="alert-body">CTA Train Tracker has no arrivals for this station. It may be closed.</p>
+								{/if}
+							</div>
 						</div>
 					{/if}
 					{#if otherAlerts.length}
-						<ul class="mb-4 flex flex-col gap-2">
+						<ul class="alert-list">
 							{#each otherAlerts as alert (alert.id)}
-								<li>
-									<details class="station-alert">
-										<summary class="cursor-pointer font-medium">{alert.headline}</summary>
-										<p class="mt-1 text-sm">{alert.description}</p>
-										{#if alert.url}
-											<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- external CTA page -->
-											<a class="text-sm underline" href={alert.url} target="_blank" rel="noopener">
-												More from the CTA
-											</a>
-										{/if}
+								<li in:fly={{ y: -8, duration: 300, easing: cubicOut }}>
+									<details class="glass-alert">
+										<summary>
+											<span class="alert-icon" aria-hidden="true">!</span>
+											<span class="alert-headline">{alert.headline}</span>
+											<span class="alert-chevron" aria-hidden="true"></span>
+										</summary>
+										<div class="alert-details">
+											<p class="alert-body">{alert.description}</p>
+											{@render alertLink(alert.url)}
+										</div>
 									</details>
 								</li>
 							{/each}
@@ -312,7 +315,7 @@
 					{:else if trainData.errNm}
 						<div class="text-error">Error: {trainData.errNm}</div>
 					{:else if !trainData.eta?.length}
-						<div class="text-center text-gray-500 italic">No upcoming trains at this station.</div>
+						<p class="empty-state">No trains are due at this station right now.</p>
 					{:else}
 						<ul class="list" in:fly|global={{ y: -25, duration: 450, delay: 100, easing: backOut }}>
 							<!-- Key by the train (run + line + platform), not its arrival time: the CTA revises
@@ -331,15 +334,15 @@
 									</div>
 									<div class="flex flex-grow items-center justify-between">
 										<div>
-											<div class="font-bold">{destNm}</div>
+											<div class="font-semibold">{destNm}</div>
 											{#if heading !== null && false}
 												<!-- TODO: fix heading display -->
-												<div class="arrival-subtitle text-sm text-gray-500">
+												<div class="arrival-subtitle secondary-text text-sm">
 													{getCardinal(Number(heading))}bound
 												</div>
 											{/if}
 										</div>
-										<div class="arrival-time text-right text-xl font-light">
+										<div class="arrival-time text-right text-lg font-semibold">
 											<!-- Only the time animates when it changes: the old value slides out as the new one slides in. -->
 											{#key timeLabel}
 												<span
@@ -359,26 +362,152 @@
 					<div class="text-error">Error: {trainData.errNm}</div>
 				{/if}
 			{:else}
-				<div class="text-center text-gray-500 italic">Enter a station to see arrival times.</div>
+				<p class="empty-state">Search for a station or use your location to see arrivals.</p>
 			{/if}
 		</div>
 	</section>
 </div>
 
 <style>
-	.station-alert {
-		margin-bottom: 1rem;
-		padding: 0.75rem 1rem;
-		border-left: 4px solid #f59e0b;
-		border-radius: 0.5rem;
-		background: color-mix(in srgb, #f59e0b 12%, transparent);
+	/* Alert cards sit inside the glass panel, so they are tinted content surfaces, not a second
+	   layer of glass: a tint over the content fill, a light rim brightest at the top, a soft shadow. */
+	.glass-alert {
+		--tint: 255 159 10; /* systemOrange */
+		position: relative;
+		margin-bottom: 0.75rem;
+		border-radius: 20px;
+		color: var(--text);
+		background:
+			linear-gradient(
+				160deg,
+				rgb(var(--tint) / 0.2) 0%,
+				rgb(var(--tint) / 0.07) 55%,
+				rgb(var(--tint) / 0.12) 100%
+			),
+			var(--content-bg);
+		box-shadow:
+			inset 0 1px 0 var(--glass-highlight),
+			inset 0 -1px 1px rgb(var(--tint) / 0.12),
+			0 10px 30px -12px rgb(var(--tint) / 0.35),
+			0 2px 8px var(--glass-shadow);
+		overflow: hidden;
 		&.closed {
-			border-left-color: #dc2626;
-			background: color-mix(in srgb, #dc2626 12%, transparent);
+			--tint: 255 69 58; /* systemRed */
+			display: flex;
+			gap: 0.75rem;
+			padding: 1rem 1.125rem;
+		}
+		/* Rim: a 1px gradient border, bright at the top left and fading toward the bottom. */
+		&::before {
+			content: '';
+			position: absolute;
+			inset: 0;
+			padding: 1px;
+			border-radius: inherit;
+			background: linear-gradient(
+				160deg,
+				var(--glass-rim) 0%,
+				transparent 40%,
+				transparent 70%,
+				rgb(var(--tint) / 0.45) 100%
+			);
+			mask:
+				linear-gradient(#000 0 0) content-box exclude,
+				linear-gradient(#000 0 0);
+			pointer-events: none;
 		}
 	}
-	li > .station-alert {
-		margin-bottom: 0;
+	.alert-list {
+		display: flex;
+		flex-direction: column;
+		gap: 0.5rem;
+		margin-bottom: 1rem;
+		.glass-alert {
+			margin-bottom: 0;
+		}
+	}
+	.alert-icon {
+		flex: none;
+		display: grid;
+		place-items: center;
+		width: 1.5rem;
+		height: 1.5rem;
+		border-radius: 50%;
+		background: rgb(var(--tint));
+		color: #fff;
+		font-size: 0.85rem;
+		font-weight: 700;
+		box-shadow:
+			inset 0 1px 0 rgb(255 255 255 / 0.45),
+			0 2px 6px rgb(var(--tint) / 0.45);
+	}
+	.alert-content {
+		min-width: 0;
+	}
+	.alert-eyebrow {
+		color: rgb(var(--tint));
+		font-size: 0.75rem;
+		font-weight: 700;
+		letter-spacing: 0.04em;
+		text-transform: uppercase;
+	}
+	.alert-headline {
+		font-weight: 500;
+		line-height: 1.3;
+	}
+	.alert-body {
+		margin-top: 0.25rem;
+		font-size: 0.875rem;
+		line-height: 1.4;
+		opacity: 0.8;
+	}
+	.alert-link {
+		display: inline-block;
+		margin-top: 0.5rem;
+		padding: 0.25rem 0.75rem;
+		border-radius: 9999px;
+		background: var(--control-fill);
+		box-shadow: inset 0 1px 0 var(--glass-highlight);
+		font-size: 0.8rem;
+		font-weight: 500;
+		transition: background-color 0.2s ease;
+		&:hover {
+			background: rgb(var(--tint) / 0.2);
+		}
+	}
+	summary {
+		display: flex;
+		align-items: center;
+		gap: 0.75rem;
+		padding: 0.75rem 1.125rem;
+		cursor: pointer;
+		list-style: none;
+		&::-webkit-details-marker {
+			display: none;
+		}
+		.alert-headline {
+			flex: 1;
+			font-size: 0.925rem;
+		}
+	}
+	.alert-chevron {
+		flex: none;
+		width: 0.5rem;
+		height: 0.5rem;
+		border-right: 2px solid currentColor;
+		border-bottom: 2px solid currentColor;
+		opacity: 0.5;
+		transform: rotate(-45deg);
+		transition: transform 0.25s ease;
+	}
+	details[open] .alert-chevron {
+		transform: rotate(45deg);
+	}
+	.alert-details {
+		padding: 0 1.125rem 0.875rem 3.375rem;
+		.alert-body {
+			margin-top: 0;
+		}
 	}
 	#favorites-card {
 		height: 152px;
@@ -401,30 +530,32 @@
 			overflow-x: clip;
 		}
 	}
-	.gradient {
-		pointer-events: none;
-		position: absolute;
-		top: 0;
-		bottom: 0;
-		width: 4rem;
-	}
-	.left.gradient {
-		left: 0;
-		right: auto;
-		background: linear-gradient(
+	.favorites-scroll {
+		--fade-l: 0px;
+		--fade-r: 0px;
+		mask-image: linear-gradient(
 			to right,
-			hsl(from var(--card-bg) h s l / 100%),
-			hsl(from var(--card-bg) h s l / 0%)
+			transparent 0,
+			#000 var(--fade-l),
+			#000 calc(100% - var(--fade-r)),
+			transparent 100%
 		);
+		scrollbar-width: none;
+		&.fade-left {
+			--fade-l: 3rem;
+		}
+		&.fade-right {
+			--fade-r: 3rem;
+		}
 	}
-	.right.gradient {
-		right: 0;
-		left: auto;
-		background: linear-gradient(
-			to left,
-			hsl(from var(--card-bg) h s l / 100%),
-			hsl(from var(--card-bg) h s l / 0%)
-		);
+	.empty-state {
+		display: grid;
+		place-items: center;
+		height: 100%;
+		min-height: 3rem;
+		padding: 0 1rem;
+		text-align: center;
+		color: var(--secondary-text);
 	}
 	.arrivals-container {
 		min-height: 152px;
@@ -434,26 +565,41 @@
 		justify-content: space-between;
 		margin-bottom: 20px;
 	}
+	/* Arrivals are content, so they sit on a near-solid inset list, not on bare glass. */
 	.list {
-		box-shadow: 0 8px 24px rgba(2, 6, 23, 0.12);
 		list-style: none;
 		margin: 0;
 		padding: 0;
-		border-radius: 24px;
-		background-color: var(--list-bg);
+		border-radius: 20px;
+		background-color: var(--content-bg);
+		overflow: hidden;
 	}
 	.list-row {
+		position: relative;
 		display: flex;
-		gap: 1rem;
+		gap: 0.875rem;
 		align-items: center;
-		padding: 0.75rem;
-		padding-right: 1.5rem;
-		border-bottom: 1px solid var(--muted-border);
+		padding: 0.625rem 1.25rem 0.625rem 0.75rem;
+		font-variant-numeric: tabular-nums;
+		/* Separator inset past the line tile, as in an iOS list. */
+		&:not(:last-child)::after {
+			content: '';
+			position: absolute;
+			left: 4.25rem;
+			right: 0;
+			bottom: 0;
+			height: 1px;
+			background: var(--separator);
+		}
 	}
 	.line-color {
-		width: 40px;
-		height: 40px;
+		width: 2.5rem;
+		height: 2.5rem;
 		border-radius: 12px;
+		/* Top highlight, plus a faint edge so dark lines (Brown) still read on a dark list. */
+		box-shadow:
+			inset 0 1px 0 rgb(255 255 255 / 0.35),
+			inset 0 0 0 1px rgb(255 255 255 / 0.1);
 	}
 	.arrival-time {
 		/* Stack the outgoing and incoming time in one cell so they cross over in place. */

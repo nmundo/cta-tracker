@@ -1,79 +1,171 @@
 @import 'tailwindcss';
 
+/*
+ * Liquid Glass tokens.
+ *
+ * Layers, back to front:
+ *   canvas   the page, washed with soft CTA line colors so glass has something to refract
+ *   glass    floating surfaces: the two panels and the search popover
+ *   content  solid-ish surfaces inside glass (arrival rows), so text never sits on raw blur
+ *   fills    controls inside glass (search field, buttons): tinted fills, never a second glass layer
+ */
 :root {
-	--bg: #ffffff;
-	--text: #0b1220;
-	--input-text: #2b2b2b;
-	--placeholder: #9ca3af;
-	--card-bg: rgba(255, 255, 255, 0.02);
-	--muted-border: rgba(0, 0, 0, 0.06);
-	--accent: #28587b;
-	--glass-bg: rgba(255, 255, 255, 0.1);
-	--search-bg: rgba(30, 30, 30, 0.04);
-	--btn-hover-bg: rgba(40, 88, 123, 0.1);
-	--btn-active-bg: rgba(40, 88, 123, 0.2);
+	color-scheme: light;
+
+	--bg: #eef1f6;
+	--text: rgb(0 0 0 / 0.88);
+	--secondary-text: rgb(60 60 67 / 0.62);
+	--input-text: var(--text);
+	--placeholder: rgb(60 60 67 / 0.45);
+	--accent: #007aff;
+	--separator: rgb(60 60 67 / 0.16);
+
+	/* Glass: translucent fill, background blur, a bright rim and a soft shadow. */
+	--glass-fill: rgb(255 255 255 / 0.55);
+	--glass-blur: blur(30px) saturate(180%);
+	--glass-highlight: rgb(255 255 255 / 0.9);
+	--glass-rim: rgb(255 255 255 / 0.95);
+	--glass-shadow: rgb(15 23 42 / 0.1);
+	--glass-solid: #f7f8fb;
+	/* Thicker glass for popovers, which float over busy content and must stay legible. */
+	--glass-thick: rgb(250 250 252 / 0.82);
+
+	--content-bg: rgb(255 255 255 / 0.78);
+	--control-fill: rgb(120 120 128 / 0.12);
+	--control-fill-hover: rgb(120 120 128 / 0.2);
+
 	--station-info-bg: #565a5c;
 	--station-letter-color: #ffffff;
-	--list-bg: #f9f9f9;
-	--color-bar-border: rgb(255, 255, 255);
-	--title: #0b122071;
+	--color-bar-border: rgb(255 255 255);
+
+	/* Opacity of the line-color wash behind everything. */
+	--wash-strength: 0.45;
 }
 
 @media (prefers-color-scheme: dark) {
 	:root {
-		--bg: #1c1c21;
-		--text: #e6eef8;
-		--input-text: #e9e9f6;
-		--placeholder: rgba(255, 255, 255, 0.6);
-		--card-bg: #26262c;
-		--muted-border: rgba(255, 255, 255, 0.03);
-		--accent: #28587b;
-		--glass-bg: rgba(255, 255, 255, 0.04);
-		--search-bg: rgba(255, 255, 255, 0.03);
-		--title: #90969d;
-		--list-bg: #2f3037;
+		color-scheme: dark;
+
+		--bg: #0d0e12;
+		--text: rgb(255 255 255 / 0.92);
+		--secondary-text: rgb(235 235 245 / 0.6);
+		--placeholder: rgb(235 235 245 / 0.4);
+		--accent: #0a84ff;
+		--separator: rgb(84 84 88 / 0.45);
+
+		--glass-fill: rgb(40 40 46 / 0.5);
+		--glass-highlight: rgb(255 255 255 / 0.2);
+		--glass-rim: rgb(255 255 255 / 0.32);
+		--glass-shadow: rgb(0 0 0 / 0.45);
+		--glass-solid: #1f2026;
+		--glass-thick: rgb(36 36 42 / 0.86);
+
+		--content-bg: rgb(28 28 32 / 0.72);
+		--control-fill: rgb(118 118 128 / 0.24);
+		--control-fill-hover: rgb(118 118 128 / 0.34);
+
+		--color-bar-border: rgb(28 28 32);
+		--wash-strength: 0.5;
 	}
 }
 
-.dark {
-	color-scheme: dark;
-	--bg: #1c1c21;
-	--text: #e6eef8;
-	--input-text: #e9e9f6;
-	--placeholder: rgba(255, 255, 255, 0.6);
-	--card-bg: #26262c;
-	--muted-border: rgba(255, 255, 255, 0.03);
-	--accent: #28587b;
-	--glass-bg: rgba(255, 255, 255, 0.04);
-	--search-bg: rgba(255, 255, 255, 0.03);
-	--title: #90969d;
-	--list-bg: #2f3037;
+body {
+	font-family:
+		-apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, 'Segoe UI', Roboto, sans-serif;
+	background-color: var(--bg);
+	color: var(--text);
+	min-height: 100dvh;
+	-webkit-font-smoothing: antialiased;
 }
 
-body {
-	font-family: 'Ubuntu', sans-serif;
-	background-color: var(--bg);
+/* Soft fields of the CTA line colors, fixed behind the page. This is what the glass bends. */
+body::before {
+	content: '';
+	position: fixed;
+	inset: -10%;
+	z-index: -1;
+	pointer-events: none;
+	opacity: var(--wash-strength);
+	background:
+		radial-gradient(40% 35% at 12% 18%, #00a1de 0%, transparent 70%),
+		radial-gradient(35% 30% at 85% 12%, #c60c30 0%, transparent 70%),
+		radial-gradient(40% 35% at 70% 75%, #522398 0%, transparent 70%),
+		radial-gradient(35% 30% at 20% 85%, #009b3a 0%, transparent 70%),
+		radial-gradient(30% 25% at 50% 45%, #f9461c 0%, transparent 70%);
+	filter: blur(60px);
+}
+
+/* A floating glass panel. Inner corners follow it: radius 36px minus 16px padding = 20px. */
+.card {
+	position: relative;
+	padding: 1rem;
+	border-radius: 36px;
+	background: var(--glass-fill);
+	backdrop-filter: var(--glass-blur);
+	-webkit-backdrop-filter: var(--glass-blur);
+	box-shadow:
+		inset 0 1px 0 var(--glass-highlight),
+		0 1px 2px var(--glass-shadow),
+		0 20px 50px -20px var(--glass-shadow);
+}
+/* Rim: a 1px edge that catches light along the top and fades down the sides. */
+.card::before {
+	content: '';
+	position: absolute;
+	inset: 0;
+	padding: 1px;
+	border-radius: inherit;
+	background: linear-gradient(
+		170deg,
+		var(--glass-rim) 0%,
+		transparent 35%,
+		transparent 75%,
+		var(--glass-highlight) 100%
+	);
+	mask:
+		linear-gradient(#000 0 0) content-box exclude,
+		linear-gradient(#000 0 0);
+	pointer-events: none;
+}
+
+.card-title {
+	margin: 0 0 0.5rem 1.25rem;
+	font-size: 1.375rem;
+	font-weight: 700;
+	letter-spacing: -0.01em;
 	color: var(--text);
 }
 
-.card {
-	background: var(--card-bg);
-	padding: 1rem;
-	border-radius: 40px;
-	box-shadow: 0 6px 18px rgba(2, 6, 23, 0.12);
-}
-.card-title {
-	margin-left: 1.75rem;
-	font-weight: 500;
-	font-size: 1.125rem;
-	margin-bottom: 0.25rem;
-	color: var(--title);
+.secondary-text {
+	color: var(--secondary-text);
 }
 
 .favorites-container:has(button:hover) button:not(:hover) {
-	transform: scale(0.95);
+	transform: scale(0.96);
 }
 
 .text-error {
-	color: #f87171;
+	color: #ff3b30;
+}
+
+:focus-visible {
+	outline: 2px solid var(--accent);
+	outline-offset: 2px;
+}
+
+@media (prefers-reduced-transparency: reduce) {
+	.card {
+		background: var(--glass-solid);
+		backdrop-filter: none;
+		-webkit-backdrop-filter: none;
+	}
+	body::before {
+		display: none;
+	}
+}
+
+@media (prefers-contrast: more) {
+	.card {
+		outline: 1px solid var(--separator);
+	}
 }
