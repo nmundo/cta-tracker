@@ -8,7 +8,6 @@ import { base, build, files, version } from '$service-worker'
 const sw = self as unknown as ServiceWorkerGlobalScope
 
 const CACHE = `cache-${version}`
-const FONT_CACHE = 'fonts'
 
 // Built JS/CSS plus everything in /static. These paths already include the base path.
 const ASSETS = new Set([...build, ...files])
@@ -29,8 +28,9 @@ sw.addEventListener('install', (event) => {
 sw.addEventListener('activate', (event) => {
 	event.waitUntil(
 		(async () => {
+			// Drops old versions, and the Google Fonts cache from before the app used the system font.
 			for (const key of await caches.keys()) {
-				if (key !== CACHE && key !== FONT_CACHE) await caches.delete(key)
+				if (key !== CACHE) await caches.delete(key)
 			}
 			await sw.clients.claim()
 		})()
@@ -43,17 +43,11 @@ sw.addEventListener('fetch', (event) => {
 
 	const url = new URL(request.url)
 
-	// Google Fonts: cache-first, they never change for a given URL.
-	if (url.hostname === 'fonts.googleapis.com' || url.hostname === 'fonts.gstatic.com') {
-		event.respondWith(cacheFirst(FONT_CACHE, request))
-		return
-	}
-
 	if (url.origin !== sw.location.origin) return
 
 	// Static assets: always from the versioned cache.
 	if (ASSETS.has(url.pathname)) {
-		event.respondWith(cacheFirst(CACHE, request))
+		event.respondWith(cacheFirst(request))
 		return
 	}
 
@@ -77,11 +71,11 @@ sw.addEventListener('fetch', (event) => {
 	// Everything else (remote functions with live arrivals, analytics) goes straight to the network.
 })
 
-async function cacheFirst(cacheName: string, request: Request) {
-	const cache = await caches.open(cacheName)
+async function cacheFirst(request: Request) {
+	const cache = await caches.open(CACHE)
 	const cached = await cache.match(request)
 	if (cached) return cached
 	const response = await fetch(request)
-	if (response.ok || response.type === 'opaque') await cache.put(request, response.clone())
+	if (response.ok) await cache.put(request, response.clone())
 	return response
 }
