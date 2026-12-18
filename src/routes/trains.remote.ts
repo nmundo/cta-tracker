@@ -3,6 +3,8 @@ import { error } from '@sveltejs/kit'
 import { TRAIN_API_KEY } from '$env/static/private'
 import dummyData from '../dummyData'
 
+const CTA_TIMEOUT_MS = 5000
+
 const colorMap = [
 	{ key: 'red', name: 'Red' },
 	{ key: 'blue', name: 'Blue' },
@@ -22,9 +24,19 @@ export const getTrainTimes = query('unchecked', async (mapId: string) => {
 		error(400, 'Invalid station id')
 	}
 
-	const response = await fetch(
-		`https://lapi.transitchicago.com/api/1.0/ttarrivals.aspx?key=${TRAIN_API_KEY}&mapid=${encodeURIComponent(mapId)}&outputType=JSON`
-	)
+	let response: Response
+	try {
+		response = await fetch(
+			`https://lapi.transitchicago.com/api/1.0/ttarrivals.aspx?key=${TRAIN_API_KEY}&mapid=${encodeURIComponent(mapId)}&outputType=JSON`,
+			// Don't let a hung CTA API hold the request (and the client's spinner) open.
+			{ signal: AbortSignal.timeout(CTA_TIMEOUT_MS) }
+		)
+	} catch (e) {
+		if (e instanceof DOMException && e.name === 'TimeoutError') {
+			error(504, 'CTA arrivals API timed out')
+		}
+		error(502, 'CTA arrivals API request failed')
+	}
 
 	if (!response.ok) {
 		error(502, 'CTA arrivals API request failed')
