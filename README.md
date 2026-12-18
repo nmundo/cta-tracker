@@ -5,36 +5,39 @@ Basic side project to get familiar with Svelte. Simple app for checking upcoming
 ### To Do List
 
 #### Fixes
+
 - [x] Fix search bar dark mode
 - [x] Fix search bar results not showing up when typing
 - [x] Clean up api response
 - [ ] Have station colors come from stations API not arrivals API
-- [ ] Fix favorites icons for numbered stations
+- [x] Fix favorites icons for numbered stations
 
 #### Short Range
+
 - [x] Show upcoming times for trains
 - [x] Favorites
-  - [X] Add favorites
-  - [X] delete favorites
+  - [x] Add favorites
+  - [x] delete favorites
 - [x] Split up station names into name and branch
 - [x] Add a way to delete favorites
 - [x] Geolocation
 - [ ] a11y
   - [ ] keyboard navigation
-  - [X] search results
+  - [x] search results
 - [x] Remote functions
 - [x] Search for stations/autocomplete
 - [x] Add UI for managing favorites
 - [ ] Add animations
   - [x] Refresh button
   - [ ] Favorites button
-  - [X] Adding/deleting favorites
+  - [x] Adding/deleting favorites
   - [ ] loading
     - [ ] favorites
     - [ ] arrivals
 - [ ] Add a loading state when fetching data
 
 #### Long Range
+
 - [ ] Bus stops
 - [ ] Reorder favorites
 - [ ] Service alerts
