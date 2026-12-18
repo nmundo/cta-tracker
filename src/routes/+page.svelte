@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { browser } from '$app/environment'
+	import { onMount, untrack } from 'svelte'
 	import { getStations, getTrainTimes } from './trains.remote'
 	import { LINES } from '../lib/constants'
 	import StationLogo from '$lib/components/StationLogo.svelte'
@@ -16,9 +16,9 @@
 	let mapId = $state('')
 	let trainData: TrainData | null = $state(null)
 	let errorMsg: string | null = $state(null)
-	let favorites = $state<StationInfo[]>(
-		browser && JSON.parse(localStorage.getItem('favorites') || '[]')
-	)
+	// Start empty on both server and client so hydration matches; load saved favorites after mount.
+	let favorites = $state<StationInfo[]>([])
+	let favoritesLoaded = $state(false)
 	let isFavorite = $derived.by(() =>
 		trainData?.eta?.[0] ? favorites.some((f) => f.staId === trainData!.eta[0].staId) : false
 	)
@@ -36,8 +36,20 @@
 		showRightFade = el.scrollLeft < maxScroll - 1
 	}
 
+	onMount(() => {
+		try {
+			const saved = JSON.parse(localStorage.getItem('favorites') ?? '[]')
+			if (Array.isArray(saved)) favorites = saved
+		} catch {
+			// Corrupt value: ignore it, the next save overwrites it.
+		}
+		favoritesLoaded = true
+	})
+
 	$effect(() => {
-		localStorage.setItem('favorites', JSON.stringify(favorites))
+		const json = JSON.stringify(favorites)
+		// Don't overwrite saved favorites with the empty initial list before they're loaded.
+		if (favoritesLoaded) localStorage.setItem('favorites', json)
 	})
 
 	$effect.pre(() => {
@@ -48,23 +60,58 @@
 		}
 	})
 
+	const AUTO_REFRESH_MS = 60_000
+
+	// Each call gets an id; only the most recent call may write results, so a slow
+	// response for a previously selected station can't overwrite the current one.
+	let latestRequest = 0
+
 	const loadTrains = async (id: string) => {
+		const request = ++latestRequest
 		loading = true
 		errorMsg = null
 		try {
-			trainData = await getTrainTimes(id)
+			// Remote queries are cached per argument, so refresh() to get live arrivals.
+			const query = getTrainTimes(id)
+			await query.refresh()
+			if (request !== latestRequest) return
+			trainData = query.current ?? null
+			now = Date.now()
 		} catch {
+			if (request !== latestRequest) return
 			trainData = null
 			errorMsg = 'Could not load arrivals. Please try again.'
 		} finally {
-			loading = false
+			if (request === latestRequest) loading = false
 		}
 	}
 
+	// Load the selected station, then keep it fresh while the page is visible.
 	$effect(() => {
-		if (mapId) {
-			loadTrains(mapId)
+		const id = mapId
+		if (!id) return
+
+		untrack(() => loadTrains(id))
+
+		const interval = setInterval(() => {
+			if (!document.hidden) loadTrains(id)
+		}, AUTO_REFRESH_MS)
+		const onVisible = () => {
+			if (!document.hidden) loadTrains(id)
 		}
+		document.addEventListener('visibilitychange', onVisible)
+
+		return () => {
+			clearInterval(interval)
+			document.removeEventListener('visibilitychange', onVisible)
+		}
+	})
+
+	// Ticking clock so "X min" counts down between refreshes.
+	let now = $state(Date.now())
+	$effect(() => {
+		const tick = setInterval(() => (now = Date.now()), 15_000)
+		return () => clearInterval(tick)
 	})
 
 	const addFavorite = (station: StationInfo) => {
@@ -90,7 +137,7 @@
 
 	const calcTimeDelta = (arrivalTime: string) => {
 		const time = new Date(arrivalTime)
-		const mins = Math.round((time.getTime() - Date.now()) / 1000 / 60)
+		const mins = Math.round((time.getTime() - now) / 1000 / 60)
 		return mins
 	}
 
@@ -105,7 +152,9 @@
 	<section>
 		<h2 class="card-title">Favorites</h2>
 		<div id="favorites-card" class="card bg-base-200 p-4">
-			{#if favorites.length === 0}
+			{#if !favoritesLoaded}
+				<!-- Saved favorites load after mount; render nothing until then to avoid flashing the empty state. -->
+			{:else if favorites.length === 0}
 				<div class="text-center text-gray-500 italic" style="height: 100%; align-content: center;">
 					Add some favorites!
 				</div>
