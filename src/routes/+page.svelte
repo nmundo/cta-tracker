@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { onMount, untrack } from 'svelte'
-	import { getStations, getTrainTimes } from './trains.remote'
+	import { getAlerts, getStations, getTrainTimes } from './trains.remote'
+	import { alertsForStation } from '$lib/alerts'
 	import { LINES } from '../lib/constants'
 	import StationLogo from '$lib/components/StationLogo.svelte'
 	import SearchBar from '$lib/components/SearchBar.svelte'
@@ -26,6 +27,38 @@
 	let stationLines = $derived<LineKey[]>(station ? Array.from(station.lines) : [])
 	// CTA's arrivals staId is the station's map_id.
 	let isFavorite = $derived(favorites.some((f) => f.staId === loadedMapId))
+
+	// Active rail alerts. Loaded in the browser so a slow alerts API never holds up the page.
+	let alerts = $state<StationAlert[]>([])
+	let stationAlerts = $derived(station ? alertsForStation(alerts, station) : [])
+	let closure = $derived(stationAlerts.find((a) => a.closure) ?? null)
+	let otherAlerts = $derived(stationAlerts.filter((a) => a !== closure))
+	let closedIds = $derived(
+		new Set(
+			trainStations
+				.filter((s) => alertsForStation(alerts, s).some((a) => a.closure))
+				.map((s) => s.map_id)
+		)
+	)
+
+	const loadAlerts = async () => {
+		try {
+			const query = getAlerts()
+			await query.refresh()
+			alerts = query.current ?? alerts
+		} catch {
+			// Alerts are extra information: keep the last ones and carry on.
+		}
+	}
+
+	const ALERTS_REFRESH_MS = 5 * 60_000
+	$effect(() => {
+		untrack(loadAlerts)
+		const interval = setInterval(() => {
+			if (!document.hidden) loadAlerts()
+		}, ALERTS_REFRESH_MS)
+		return () => clearInterval(interval)
+	})
 	let loading = $state(false)
 
 	let showLeftFade = $state(false)
@@ -201,6 +234,7 @@
 				<div class="flex-grow">
 					<SearchBar
 						data={trainStations}
+						{closedIds}
 						onSelect={(id) => {
 							mapId = id
 						}}
@@ -211,9 +245,7 @@
 			{#if errorMsg}
 				<div class="text-error">{errorMsg}</div>
 			{:else if trainData}
-				{#if trainData.errNm}
-					<div class="text-error">Error: {trainData.errNm}</div>
-				{:else if station}
+				{#if station}
 					<div class="header" transition:fly|global={{ y: -25, duration: 450, easing: backOut }}>
 						<span
 							in:fly={{ x: 40, duration: 350, easing: backOut }}
@@ -238,7 +270,48 @@
 							}}
 						/>
 					</div>
-					{#if !trainData.eta?.length}
+					{#if closure}
+						<div class="station-alert closed" role="status">
+							<div class="font-bold">Station closed</div>
+							<div>{closure.headline}</div>
+							<p class="text-sm">{closure.description}</p>
+							{#if closure.url}
+								<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- external CTA page -->
+								<a class="text-sm underline" href={closure.url} target="_blank" rel="noopener">
+									More from the CTA
+								</a>
+							{/if}
+						</div>
+					{:else if trainData.errCd === '103'}
+						<!-- 103 "Invalid mapid": Train Tracker no longer knows the station, but no closure alert says why. -->
+						<div class="station-alert closed" role="status">
+							<div class="font-bold">No train tracking</div>
+							<p class="text-sm">CTA Train Tracker has no arrivals for this station. It may be closed.</p>
+						</div>
+					{/if}
+					{#if otherAlerts.length}
+						<ul class="mb-4 flex flex-col gap-2">
+							{#each otherAlerts as alert (alert.id)}
+								<li>
+									<details class="station-alert">
+										<summary class="cursor-pointer font-medium">{alert.headline}</summary>
+										<p class="mt-1 text-sm">{alert.description}</p>
+										{#if alert.url}
+											<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- external CTA page -->
+											<a class="text-sm underline" href={alert.url} target="_blank" rel="noopener">
+												More from the CTA
+											</a>
+										{/if}
+									</details>
+								</li>
+							{/each}
+						</ul>
+					{/if}
+					{#if closure || trainData.errCd === '103'}
+						<!-- Closure notice above says it all. -->
+					{:else if trainData.errNm}
+						<div class="text-error">Error: {trainData.errNm}</div>
+					{:else if !trainData.eta?.length}
 						<div class="text-center text-gray-500 italic">No upcoming trains at this station.</div>
 					{:else}
 						<ul class="list" in:fly|global={{ y: -25, duration: 450, delay: 100, easing: backOut }}>
@@ -282,6 +355,8 @@
 							{/each}
 						</ul>
 					{/if}
+				{:else if trainData.errNm}
+					<div class="text-error">Error: {trainData.errNm}</div>
 				{/if}
 			{:else}
 				<div class="text-center text-gray-500 italic">Enter a station to see arrival times.</div>
@@ -291,6 +366,20 @@
 </div>
 
 <style>
+	.station-alert {
+		margin-bottom: 1rem;
+		padding: 0.75rem 1rem;
+		border-left: 4px solid #f59e0b;
+		border-radius: 0.5rem;
+		background: color-mix(in srgb, #f59e0b 12%, transparent);
+		&.closed {
+			border-left-color: #dc2626;
+			background: color-mix(in srgb, #dc2626 12%, transparent);
+		}
+	}
+	li > .station-alert {
+		margin-bottom: 0;
+	}
 	#favorites-card {
 		height: 152px;
 	}

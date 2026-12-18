@@ -2,7 +2,7 @@ type TrainTrackerResponse = {
 	ctatt: {
 		tmst: string
 		errCd: string
-		errNm: number
+		errNm: string | null
 		eta: {
 			staId: string
 			stpId: string
@@ -30,7 +30,7 @@ type TrainTrackerResponse = {
 type TrainData = {
 	tmst: string
 	errCd: string
-	errNm: number
+	errNm: string | null
 	eta: {
 		staId: string
 		stpId: string
@@ -101,4 +101,18 @@ type StationStop = {
 	lines: Set<LineKey>
 	latitude: number
 	longitude: number
+}
+
+type StationAlert = {
+	id: string
+	headline: string
+	description: string
+	impact: string
+	url: string | null
+	// Station map_ids the alert is tagged with. Some alerts (like a station closure) are tagged only with lines.
+	stationIds: string[]
+	// CTA route ids: Red, Blue, Brn, G, Org, P, Pink, Y
+	routes: string[]
+	// The whole station is closed (not just an elevator or entrance).
+	closure: boolean
 }
