@@ -1,7 +1,11 @@
 <script lang="ts">
 	import { LINES } from '$lib/constants'
 
-	const { data, onSelect }: { data: StationStop[]; onSelect: (item: string) => void } = $props()
+	const {
+		data,
+		onSelect,
+		closedIds = new Set()
+	}: { data: StationStop[]; onSelect: (item: string) => void; closedIds?: Set<string> } = $props()
 
 	let query = $state('')
 	let suggestions = $state<StationStop[]>([])
@@ -274,7 +278,12 @@
 				>
 					<div class="flex w-full items-center justify-between">
 						<div class="flex flex-col">
-							<span class="station-name">{suggestion.station_name}</span>
+							<span class="station-name">
+								{suggestion.station_name}
+								{#if closedIds.has(suggestion.map_id)}
+									<span class="closed-badge">Closed</span>
+								{/if}
+							</span>
 							<span class="station-branches">{suggestion.branches}</span>
 						</div>
 
@@ -304,6 +313,16 @@
 </div>
 
 <style>
+	.closed-badge {
+		margin-left: 0.375rem;
+		padding: 0 0.375rem;
+		border-radius: 9999px;
+		background: #dc2626;
+		color: #fff;
+		font-size: 0.7rem;
+		font-weight: 600;
+		vertical-align: middle;
+	}
 	.sr-only {
 		position: absolute;
 		width: 1px;
