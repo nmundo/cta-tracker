@@ -33,10 +33,12 @@
 		min-width: 100px;
 		width: max-content;
 		height: 50px;
-		border-radius: 6px;
+		border-radius: 14px;
 		display: flex;
-		border: 1px solid var(--muted-border);
-		box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+		position: relative;
+		box-shadow:
+			0 1px 2px var(--glass-shadow),
+			0 8px 20px -8px var(--glass-shadow);
 		overflow: hidden;
 	}
 	.info {
@@ -53,7 +55,7 @@
 	}
 	.name {
 		font-size: 20px;
-		font-weight: 500;
+		font-weight: 600;
 		margin: 0;
 		line-height: 1;
 	}

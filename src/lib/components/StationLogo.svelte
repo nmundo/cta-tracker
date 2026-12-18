@@ -42,24 +42,39 @@
 		width: 100px;
 		height: 75px;
 		flex-shrink: 0;
-		border-radius: 6px;
+		border-radius: 18px;
 		display: flex;
-		box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-		background: var(--card-bg);
-		border: 1px solid var(--muted-border);
-		backdrop-filter: blur(12px) saturate(150%);
-		box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
-		transition:
-			transform 0.25s ease,
-			box-shadow 0.25s ease;
 		position: relative;
 		overflow: hidden;
 		cursor: pointer;
+		box-shadow:
+			0 1px 2px var(--glass-shadow),
+			0 8px 20px -8px var(--glass-shadow);
+		transition:
+			transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1),
+			box-shadow 0.3s ease;
+	}
+	/* Light catching the top edge of the sign. */
+	button::after {
+		content: '';
+		position: absolute;
+		inset: 0;
+		border-radius: inherit;
+		box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.35);
+		pointer-events: none;
 	}
 
 	button:hover {
-		transform: scale(1.1);
-		box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+		transform: scale(1.05);
+		box-shadow:
+			0 1px 2px var(--glass-shadow),
+			0 14px 28px -10px var(--glass-shadow);
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		button:hover {
+			transform: none;
+		}
 	}
 
 	.info {
@@ -102,8 +117,8 @@
 
 	.label {
 		margin-top: 8px;
-		font-size: 14px;
-		font-weight: 500;
+		font-size: 13px;
+		font-weight: 600;
 		color: var(--text);
 	}
 </style>
