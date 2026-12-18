@@ -242,9 +242,17 @@
 						<div class="text-center text-gray-500 italic">No upcoming trains at this station.</div>
 					{:else}
 						<ul class="list" in:fly|global={{ y: -25, duration: 450, delay: 100, easing: backOut }}>
-							{#each trainData.eta as { destNm, arrT, rt, rn, heading }, i (rn + rt + arrT)}
+							<!-- Key by the train (run + line + platform), not its arrival time: the CTA revises
+							     arrT on most refreshes, and a changed key would rebuild and re-animate every row. -->
+							{#each trainData.eta as { destNm, arrT, rt, rn, stpId, heading }, i (rn + rt + stpId)}
 								{@const timeDelta = calcTimeDelta(arrT)}
-								<li class="list-row" in:fly={{ y: 20, duration: 200, delay: i * 50 }} out:fade>
+								{@const timeLabel = timeDelta <= 0 ? 'Now' : `${timeDelta} min`}
+								<li
+									class="list-row"
+									in:fly={{ y: 20, duration: 200, delay: i * 50 }}
+									out:fade
+									animate:flip={{ duration: 300 }}
+								>
 									<div>
 										<div class="line-color" style="background-color: {LINES[rt].hex};"></div>
 									</div>
@@ -258,8 +266,16 @@
 												</div>
 											{/if}
 										</div>
-										<div class="text-right text-xl font-light">
-											{timeDelta <= 0 ? 'Now' : `${timeDelta} min`}
+										<div class="arrival-time text-right text-xl font-light">
+											<!-- Only the time animates when it changes: the old value slides out as the new one slides in. -->
+											{#key timeLabel}
+												<span
+													in:fly={{ y: -12, duration: 250, easing: cubicOut }}
+													out:fly={{ y: 12, duration: 200, easing: cubicOut }}
+												>
+													{timeLabel}
+												</span>
+											{/key}
 										</div>
 									</div>
 								</li>
@@ -349,6 +365,15 @@
 		width: 40px;
 		height: 40px;
 		border-radius: 12px;
+	}
+	.arrival-time {
+		/* Stack the outgoing and incoming time in one cell so they cross over in place. */
+		display: grid;
+		justify-items: end;
+		overflow: hidden;
+		span {
+			grid-area: 1 / 1;
+		}
 	}
 	.arrival-subtitle {
 		opacity: 0.7;
