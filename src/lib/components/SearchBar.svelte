@@ -7,19 +7,14 @@
 	let suggestions = $state<StationStop[]>([])
 	let activeIndex = $state(-1)
 	let showSuggestions = $state(false)
-	let debounceTimeout: NodeJS.Timeout
-	let suggestionsTop = $state(0)
-	let suggestionsLeft = $state(0)
+	let debounceTimeout: ReturnType<typeof setTimeout>
 	let containerRef: HTMLDivElement | undefined = $state()
+	let containerWidth = $state(0)
 	let inputRef: HTMLInputElement | undefined = $state()
 
-	const updateDropdownPosition = () => {
-		if (containerRef) {
-			const rect = containerRef.getBoundingClientRect()
-			suggestionsTop = rect.bottom + window.scrollY + 8
-			suggestionsLeft = rect.left + window.scrollX
-		}
-	}
+	// The dropdown is absolutely positioned in .search-wrapper and lined up under the
+	// search box. Re-read whenever the box resizes so it follows layout changes.
+	const dropdownLeft = $derived(containerWidth && containerRef ? containerRef.offsetLeft : 0)
 
 	const handleInput = (e: Event) => {
 		const value = (e.target as HTMLInputElement).value
@@ -46,7 +41,6 @@
 			showSuggestions = true
 			activeIndex = 0
 			e.preventDefault()
-			updateDropdownPosition()
 			return
 		}
 
@@ -160,7 +154,7 @@
 	<div
 		class="search-container relative"
 		bind:this={containerRef}
-		onmouseenter={updateDropdownPosition}
+		bind:clientWidth={containerWidth}
 		role="search"
 	>
 		<label for="search-input" id="search-label" class="sr-only">Search for CTA station</label>
@@ -187,6 +181,14 @@
 			bind:value={query}
 			oninput={handleInput}
 			onkeydown={handleKeydown}
+			onblur={() => {
+				// Options are picked on mousedown, which fires before blur, so closing here is safe.
+				showSuggestions = false
+				activeIndex = -1
+			}}
+			onfocus={() => {
+				if (suggestions.length > 0) showSuggestions = true
+			}}
 			placeholder="Search for a station..."
 			class="glass-input pr-12 pl-12"
 			autocomplete="off"
@@ -258,8 +260,7 @@
 			class="suggestions-list"
 			role="listbox"
 			aria-labelledby="search-label"
-			style="top: {suggestionsTop}px; left: {suggestionsLeft}px; width: {containerRef?.offsetWidth ||
-				'auto'}px"
+			style="left: {dropdownLeft}px; width: {containerWidth}px"
 		>
 			{#each suggestions as suggestion, i (suggestion.map_id)}
 				<li
@@ -400,9 +401,9 @@
 	}
 
 	.suggestions-list {
-		position: fixed;
+		position: absolute;
 		z-index: 50;
-		top: auto;
+		top: calc(100% + 8px);
 		left: 0;
 		width: 100%;
 		max-height: 20rem;

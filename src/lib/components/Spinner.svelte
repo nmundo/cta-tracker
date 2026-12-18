@@ -1,69 +1,44 @@
 <script lang="ts">
-	import { onDestroy } from 'svelte'
+	import type { Snippet } from 'svelte'
 
-	const { children, spin } = $props()
+	const { children, spin }: { children: Snippet; spin: boolean } = $props()
 
-	let angle = $state(0)
+	// Starts as soon as `spin` turns on. When it turns off, keep going until the current
+	// turn completes, so the icon always comes to rest upright instead of snapping back.
 	let spinning = $state(false)
 
-	let animationFrame: number | null = $state(null)
-	let startTime: number | null = $state(null)
-
-	const startSpinning = () => {
-		spinning = true
-		const tick = () => {
-			angle = (angle + 6) % 360
-			animationFrame = requestAnimationFrame(tick)
-		}
-		tick()
-	}
 	$effect(() => {
-		$inspect(angle)
-	})
-
-	const stopSpinning = () => {
-		spinning = false
-		if (animationFrame !== null) {
-			cancelAnimationFrame(animationFrame)
-			animationFrame = null
-		}
-
-		const start = angle
-		const end = 360
-		const duration = 500
-		startTime = null
-
-		const animateToEnd = (ts: DOMHighResTimeStamp) => {
-			if (!startTime) startTime = ts
-			const elapsed = ts - startTime
-			const progress = Math.min(elapsed / duration, 1)
-			const current = (end - start) * progress
-			angle = current
-			if (elapsed < duration) {
-				animationFrame = requestAnimationFrame(animateToEnd)
-			} else {
-				angle = 0
-				animationFrame = null
-			}
-		}
-		animationFrame = requestAnimationFrame(animateToEnd)
-	}
-
-	$effect(() => {
-		if (spin && !spinning) {
-			startSpinning()
-		} else if (!spin && spinning) {
-			stopSpinning()
-		}
-	})
-
-	onDestroy(() => {
-		if (animationFrame !== null) {
-			cancelAnimationFrame(animationFrame)
-		}
+		if (spin) spinning = true
 	})
 </script>
 
-<div style="transform: rotate({angle}deg);">
+<div
+	class:spinning
+	onanimationiteration={() => {
+		if (!spin) spinning = false
+	}}
+>
 	{@render children()}
 </div>
+
+<style>
+	div {
+		display: inline-flex;
+	}
+
+	.spinning {
+		animation: spin 1s linear infinite;
+	}
+
+	@keyframes spin {
+		to {
+			transform: rotate(360deg);
+		}
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		.spinning {
+			animation-duration: 3s;
+		}
+	}
+</style>

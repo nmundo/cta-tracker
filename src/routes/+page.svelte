@@ -7,7 +7,6 @@
 	import { fade, fly } from 'svelte/transition'
 	import { backOut, cubicOut } from 'svelte/easing'
 	import FullStationLogo from '$lib/components/FullStationLogo.svelte'
-	import { SvelteSet } from 'svelte/reactivity'
 	import Toolbar from '$lib/components/Toolbar.svelte'
 	import { flip } from 'svelte/animate'
 
@@ -19,9 +18,14 @@
 	// Start empty on both server and client so hydration matches; load saved favorites after mount.
 	let favorites = $state<StationInfo[]>([])
 	let favoritesLoaded = $state(false)
-	let isFavorite = $derived.by(() =>
-		trainData?.eta?.[0] ? favorites.some((f) => f.staId === trainData!.eta[0].staId) : false
-	)
+	// The selected station's own record. Its lines are every line serving the station,
+	// not just the ones with trains arriving right now (which can be one line at night).
+	// Keyed to the station whose arrivals are shown (not mapId, which changes before they load).
+	let loadedMapId = $state('')
+	let station = $derived(trainStations.find((s) => s.map_id === loadedMapId) ?? null)
+	let stationLines = $derived<LineKey[]>(station ? Array.from(station.lines) : [])
+	// CTA's arrivals staId is the station's map_id.
+	let isFavorite = $derived(favorites.some((f) => f.staId === loadedMapId))
 	let loading = $state(false)
 
 	let showLeftFade = $state(false)
@@ -76,6 +80,7 @@
 			await query.refresh()
 			if (request !== latestRequest) return
 			trainData = query.current ?? null
+			loadedMapId = id
 			now = Date.now()
 		} catch {
 			if (request !== latestRequest) return
@@ -122,17 +127,6 @@
 
 	const removeFavorite = (stationId: string) => {
 		favorites = favorites.filter((fav) => fav.staId !== stationId)
-	}
-
-	const getLines = () => {
-		if (!trainData) return []
-
-		const linesSet = new SvelteSet<LineKey>()
-		trainData.eta.forEach((train) => {
-			linesSet.add(train.rt)
-		})
-
-		return Array.from(linesSet)
 	}
 
 	const calcTimeDelta = (arrivalTime: string) => {
@@ -219,58 +213,59 @@
 			{:else if trainData}
 				{#if trainData.errNm}
 					<div class="text-error">Error: {trainData.errNm}</div>
-				{:else if !trainData.eta?.length}
-					<div class="text-center text-gray-500 italic">No upcoming trains at this station.</div>
-				{:else}
+				{:else if station}
 					<div class="header" transition:fly|global={{ y: -25, duration: 450, easing: backOut }}>
 						<span
 							in:fly={{ x: 40, duration: 350, easing: backOut }}
 							out:fly={{ x: -40, duration: 200, easing: cubicOut }}
 						>
-							<FullStationLogo lines={getLines()} staNm={trainData.eta[0].staNm} />
+							<FullStationLogo lines={stationLines} staNm={station.station_name} />
 						</span>
 						<Toolbar
 							isFav={isFavorite}
 							{loading}
 							refresh={() => loadTrains(mapId)}
 							toggleFav={() => {
-								const sta = trainData!.eta[0]
 								if (isFavorite) {
-									removeFavorite(sta.staId)
+									removeFavorite(station.map_id)
 								} else {
 									addFavorite({
-										staId: sta.staId,
-										staNm: sta.staNm,
-										lines: getLines()
+										staId: station.map_id,
+										staNm: station.station_name,
+										lines: stationLines
 									})
 								}
 							}}
 						/>
 					</div>
-					<ul class="list" in:fly|global={{ y: -25, duration: 450, delay: 100, easing: backOut }}>
-						{#each trainData.eta as { destNm, arrT, rt, rn, heading }, i (rn + rt + arrT)}
-							{@const timeDelta = calcTimeDelta(arrT)}
-							<li class="list-row" in:fly={{ y: 20, duration: 200, delay: i * 50 }} out:fade>
-								<div>
-									<div class="line-color" style="background-color: {LINES[rt].hex};"></div>
-								</div>
-								<div class="flex flex-grow items-center justify-between">
+					{#if !trainData.eta?.length}
+						<div class="text-center text-gray-500 italic">No upcoming trains at this station.</div>
+					{:else}
+						<ul class="list" in:fly|global={{ y: -25, duration: 450, delay: 100, easing: backOut }}>
+							{#each trainData.eta as { destNm, arrT, rt, rn, heading }, i (rn + rt + arrT)}
+								{@const timeDelta = calcTimeDelta(arrT)}
+								<li class="list-row" in:fly={{ y: 20, duration: 200, delay: i * 50 }} out:fade>
 									<div>
-										<div class="font-bold">{destNm}</div>
-										{#if heading !== null && false}
-											<!-- TODO: fix heading display -->
-											<div class="arrival-subtitle text-sm text-gray-500">
-												{getCardinal(Number(heading))}bound
-											</div>
-										{/if}
+										<div class="line-color" style="background-color: {LINES[rt].hex};"></div>
 									</div>
-									<div class="text-right text-xl font-light">
-										{timeDelta <= 0 ? 'Now' : `${timeDelta} min`}
+									<div class="flex flex-grow items-center justify-between">
+										<div>
+											<div class="font-bold">{destNm}</div>
+											{#if heading !== null && false}
+												<!-- TODO: fix heading display -->
+												<div class="arrival-subtitle text-sm text-gray-500">
+													{getCardinal(Number(heading))}bound
+												</div>
+											{/if}
+										</div>
+										<div class="text-right text-xl font-light">
+											{timeDelta <= 0 ? 'Now' : `${timeDelta} min`}
+										</div>
 									</div>
-								</div>
-							</li>
-						{/each}
-					</ul>
+								</li>
+							{/each}
+						</ul>
+					{/if}
 				{/if}
 			{:else}
 				<div class="text-center text-gray-500 italic">Enter a station to see arrival times.</div>
@@ -297,7 +292,8 @@
 			gap: 0;
 			width: 100%;
 			max-width: 100%;
-			overflow-x: hidden;
+			/* clip, not hidden: hidden would turn on overflow-y scrolling and trap the search dropdown */
+			overflow-x: clip;
 		}
 	}
 	.gradient {
