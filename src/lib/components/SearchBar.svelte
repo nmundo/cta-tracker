@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { LINES } from '$lib/constants'
+	import { getNearestStation } from '$lib/geo'
 
 	const {
 		data,
@@ -11,6 +12,8 @@
 	let suggestions = $state<StationStop[]>([])
 	let activeIndex = $state(-1)
 	let showSuggestions = $state(false)
+	// Only true once a search has finished and found nothing.
+	let noResults = $state(false)
 	let debounceTimeout: ReturnType<typeof setTimeout>
 	let containerRef: HTMLDivElement | undefined = $state()
 	let containerWidth = $state(0)
@@ -23,6 +26,7 @@
 	const handleInput = (e: Event) => {
 		const value = (e.target as HTMLInputElement).value
 		query = value
+		noResults = false
 		clearTimeout(debounceTimeout)
 
 		debounceTimeout = setTimeout(() => {
@@ -36,6 +40,7 @@
 				item.station_descriptive_name.toLowerCase().includes(value.toLowerCase())
 			)
 			showSuggestions = suggestions.length > 0
+			noResults = suggestions.length === 0
 			activeIndex = -1
 		}, 200)
 	}
@@ -94,7 +99,9 @@
 	}
 
 	const selectSuggestion = (item: StationStop) => {
+		clearTimeout(debounceTimeout)
 		query = item.station_descriptive_name
+		noResults = false
 		showSuggestions = false
 		suggestions = []
 		activeIndex = -1
@@ -104,35 +111,13 @@
 	}
 
 	const clearQuery = () => {
+		clearTimeout(debounceTimeout)
 		query = ''
+		noResults = false
 		suggestions = []
 		showSuggestions = false
 		activeIndex = -1
 		inputRef?.focus()
-	}
-
-	const getNearestStation = (lat: number, lon: number) => {
-		let nearest = null
-		let nearestDist = Infinity
-
-		for (const st of data) {
-			if (!st.latitude || !st.longitude) continue
-			const dLat = ((st.latitude - lat) * Math.PI) / 180
-			const dLon = ((st.longitude - lon) * Math.PI) / 180
-			const a =
-				Math.sin(dLat / 2) ** 2 +
-				Math.cos((lat * Math.PI) / 180) *
-					Math.cos((st.latitude * Math.PI) / 180) *
-					Math.sin(dLon / 2) ** 2
-			const c = 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a))
-			const dist = 6371 * c // km
-
-			if (dist < nearestDist) {
-				nearestDist = dist
-				nearest = st
-			}
-		}
-		return nearest
 	}
 
 	const locateUser = () => {
@@ -144,7 +129,7 @@
 		navigator.geolocation.getCurrentPosition(
 			(pos) => {
 				const { latitude, longitude } = pos.coords
-				const nearest = getNearestStation(latitude, longitude)
+				const nearest = getNearestStation(data, latitude, longitude)
 				if (nearest) {
 					selectSuggestion(nearest)
 				}
@@ -291,8 +276,8 @@
 							{#each suggestion.lines as line (line)}
 								<div
 									class="h-3 w-3 rounded-full"
-									style="background-color: {LINES[line as LineKey].hex};"
-									title={LINES[line as LineKey].name}
+									style="background-color: {LINES[line].hex};"
+									title={LINES[line].name}
 								></div>
 							{/each}
 						</div>
@@ -306,7 +291,7 @@
 	<div class="sr-only" role="status" aria-live="polite">
 		{#if showSuggestions}
 			{suggestions.length} {suggestions.length === 1 ? 'result' : 'results'} available
-		{:else if query.length > 0}
+		{:else if noResults}
 			No results
 		{/if}
 	</div>
