@@ -3,10 +3,12 @@
 	import favicon from '#lib/assets/favicon.svg'
 	import Footer from '#lib/components/Footer.svelte'
 	import { startAnalytics } from '#lib/analytics.svelte.ts'
+	import { startSpeedInsights } from '#lib/speed-insights.svelte.ts'
 
 	let { children } = $props()
 
 	startAnalytics()
+	startSpeedInsights()
 </script>
 
 <svelte:head>
