@@ -21,8 +21,11 @@ CI runs lint, check, test and build on every pull request. Use pnpm only; don't 
   - `getStations()`: the saved station list
   - `getTrainTimes(mapId)`: live arrivals from Train Tracker
   - `getAlerts()`: active rail alerts
-- `src/routes/+page.svelte`: the page. Holds the selected station, arrivals, alerts and favorites.
-- `src/lib/server/`: server-only logic. `stations.ts` groups stops into stations and `ctaAlerts.ts` parses alerts.
+- `src/routes/+page.svelte`: the page. Connects the state below to the components and runs the refresh timers.
+- `src/lib/arrivals.svelte.ts`: `Arrivals`, the selected station and its live arrivals, including races and failed refreshes.
+- `src/lib/favorites.svelte.ts`: `Favorites`, the saved stations.
+- `src/lib/components/`: `FavoritesPanel`, `StationAlerts`, `ArrivalsList`, `SearchBar` and smaller pieces.
+- `src/lib/server/`: server-only logic. `ctaFetch.ts` makes every CTA request, `ctaAlerts.ts` parses alerts and `stations.ts` groups stops into stations.
 - `src/lib/alerts.ts`: decides which alerts apply to a station.
 - `src/lib/geo.ts`: finds the nearest station.
 - `src/lib/constants.ts`: `LINES`, the name and color of each line.
@@ -35,7 +38,8 @@ CI runs lint, check, test and build on every pull request. Use pnpm only; don't 
 - `map_id` identifies a station. `stop_id` identifies one platform direction. The CTA's arrivals call `map_id` `staId`.
 - Line keys match the CTA's codes ("Brn", not "Brown"). Get colors from `LINES[key].hex`.
 - Styling is Tailwind 4 plus component `<style>` blocks. `src/app.css` has the Liquid Glass tokens and explains the layers; use its variables so dark mode works.
-- Put logic worth testing in a plain `.ts` module with a `.test.ts` file beside it.
+- Create state classes inside a component, never at module level, where the server would share them between users.
+- Put logic worth testing in a `.ts` or `.svelte.ts` module with a `.test.ts` file beside it.
 
 ## Gotchas
 
@@ -43,6 +47,6 @@ CI runs lint, check, test and build on every pull request. Use pnpm only; don't 
 - Remote queries are cached per argument. Call `.refresh()` for live data.
 - In production the app lives at `/cta-tracker/` on Vercel. `vercel.json` redirects `/` there.
 - `TRAIN_API_KEY` goes in `.env` (see `.env.example`) and must stay on the server.
-- Favorites are in `localStorage['favorites']` as `StationInfo[]`. Load them after mount so hydration matches.
+- Favorites are in `localStorage['favorites']` as `StationInfo[]`. They load after mount so hydration matches.
 - Western and Harlem are each the name of two Blue Line stations, so never identify a station by name and line alone.
 - Times are parsed in the browser's timezone. This is deliberate, because the app is only used in Chicago.
