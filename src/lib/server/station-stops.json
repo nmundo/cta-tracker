@@ -1,0 +1,6042 @@
+[
+	{
+		"stop_id": "30161",
+		"map_id": "40830",
+		"station_name": "18th",
+		"station_descriptive_name": "18th (Pink Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": true,
+		"o": false,
+		"location": {
+			"latitude": "41.857908",
+			"longitude": "-87.669147"
+		}
+	},
+	{
+		"stop_id": "30162",
+		"map_id": "40830",
+		"station_name": "18th",
+		"station_descriptive_name": "18th (Pink Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": true,
+		"o": false,
+		"location": {
+			"latitude": "41.857908",
+			"longitude": "-87.669147"
+		}
+	},
+	{
+		"stop_id": "30213",
+		"map_id": "41120",
+		"station_name": "35th-Bronzeville-IIT",
+		"station_descriptive_name": "35th-Bronzeville-IIT (Green Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.831677",
+			"longitude": "-87.625826"
+		}
+	},
+	{
+		"stop_id": "30214",
+		"map_id": "41120",
+		"station_name": "35th-Bronzeville-IIT",
+		"station_descriptive_name": "35th-Bronzeville-IIT (Green Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.831677",
+			"longitude": "-87.625826"
+		}
+	},
+	{
+		"stop_id": "30022",
+		"map_id": "40120",
+		"station_name": "35th/Archer",
+		"station_descriptive_name": "35th/Archer (Orange Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": true,
+		"location": {
+			"latitude": "41.829353",
+			"longitude": "-87.680622"
+		}
+	},
+	{
+		"stop_id": "30023",
+		"map_id": "40120",
+		"station_name": "35th/Archer",
+		"station_descriptive_name": "35th/Archer (Orange Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": true,
+		"location": {
+			"latitude": "41.829353",
+			"longitude": "-87.680622"
+		}
+	},
+	{
+		"stop_id": "30245",
+		"map_id": "41270",
+		"station_name": "43rd",
+		"station_descriptive_name": "43rd (Green Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.816462",
+			"longitude": "-87.619021"
+		}
+	},
+	{
+		"stop_id": "30246",
+		"map_id": "41270",
+		"station_name": "43rd",
+		"station_descriptive_name": "43rd (Green Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.816462",
+			"longitude": "-87.619021"
+		}
+	},
+	{
+		"stop_id": "30209",
+		"map_id": "41080",
+		"station_name": "47th",
+		"station_descriptive_name": "47th (Green Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.809209",
+			"longitude": "-87.618826"
+		}
+	},
+	{
+		"stop_id": "30210",
+		"map_id": "41080",
+		"station_name": "47th",
+		"station_descriptive_name": "47th (Green Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.809209",
+			"longitude": "-87.618826"
+		}
+	},
+	{
+		"stop_id": "30237",
+		"map_id": "41230",
+		"station_name": "47th",
+		"station_descriptive_name": "47th (Red Line)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.810318",
+			"longitude": "-87.63094"
+		}
+	},
+	{
+		"stop_id": "30238",
+		"map_id": "41230",
+		"station_name": "47th",
+		"station_descriptive_name": "47th (Red Line)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.810318",
+			"longitude": "-87.63094"
+		}
+	},
+	{
+		"stop_id": "30024",
+		"map_id": "40130",
+		"station_name": "51st",
+		"station_descriptive_name": "51st (Green Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.80209",
+			"longitude": "-87.618487"
+		}
+	},
+	{
+		"stop_id": "30025",
+		"map_id": "40130",
+		"station_name": "51st",
+		"station_descriptive_name": "51st (Green Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.80209",
+			"longitude": "-87.618487"
+		}
+	},
+	{
+		"stop_id": "30113",
+		"map_id": "40580",
+		"station_name": "54th/Cermak",
+		"station_descriptive_name": "54th/Cermak (Pink Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": true,
+		"o": false,
+		"location": {
+			"latitude": "41.85177331",
+			"longitude": "-87.75669201"
+		}
+	},
+	{
+		"stop_id": "30114",
+		"map_id": "40580",
+		"station_name": "54th/Cermak",
+		"station_descriptive_name": "54th/Cermak (Pink Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": true,
+		"o": false,
+		"location": {
+			"latitude": "41.85177331",
+			"longitude": "-87.75669201"
+		}
+	},
+	{
+		"stop_id": "30177",
+		"map_id": "40910",
+		"station_name": "63rd",
+		"station_descriptive_name": "63rd (Red Line)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.780536",
+			"longitude": "-87.630952"
+		}
+	},
+	{
+		"stop_id": "30178",
+		"map_id": "40910",
+		"station_name": "63rd",
+		"station_descriptive_name": "63rd (Red Line)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.780536",
+			"longitude": "-87.630952"
+		}
+	},
+	{
+		"stop_id": "30191",
+		"map_id": "40990",
+		"station_name": "69th",
+		"station_descriptive_name": "69th (Red Line)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.768367",
+			"longitude": "-87.625724"
+		}
+	},
+	{
+		"stop_id": "30192",
+		"map_id": "40990",
+		"station_name": "69th",
+		"station_descriptive_name": "69th (Red Line)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.768367",
+			"longitude": "-87.625724"
+		}
+	},
+	{
+		"stop_id": "30046",
+		"map_id": "40240",
+		"station_name": "79th",
+		"station_descriptive_name": "79th (Red Line)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.750419",
+			"longitude": "-87.625112"
+		}
+	},
+	{
+		"stop_id": "30047",
+		"map_id": "40240",
+		"station_name": "79th",
+		"station_descriptive_name": "79th (Red Line)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.750419",
+			"longitude": "-87.625112"
+		}
+	},
+	{
+		"stop_id": "30275",
+		"map_id": "41430",
+		"station_name": "87th",
+		"station_descriptive_name": "87th (Red Line)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.735372",
+			"longitude": "-87.624717"
+		}
+	},
+	{
+		"stop_id": "30276",
+		"map_id": "41430",
+		"station_name": "87th",
+		"station_descriptive_name": "87th (Red Line)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.735372",
+			"longitude": "-87.624717"
+		}
+	},
+	{
+		"stop_id": "30088",
+		"map_id": "40450",
+		"station_name": "95th/Dan Ryan",
+		"station_descriptive_name": "95th/Dan Ryan (Red Line)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.722377",
+			"longitude": "-87.624342"
+		}
+	},
+	{
+		"stop_id": "30089",
+		"map_id": "40450",
+		"station_name": "95th/Dan Ryan",
+		"station_descriptive_name": "95th/Dan Ryan (Red Line)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.722377",
+			"longitude": "-87.624342"
+		}
+	},
+	{
+		"stop_id": "30131",
+		"map_id": "40680",
+		"station_name": "Adams/Wabash",
+		"station_descriptive_name": "Adams/Wabash (Brown, Green, Orange, Pink & Purple lines)",
+		"ada": false,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": true,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.879507",
+			"longitude": "-87.626037"
+		}
+	},
+	{
+		"stop_id": "30132",
+		"map_id": "40680",
+		"station_name": "Adams/Wabash",
+		"station_descriptive_name": "Adams/Wabash (Brown, Green, Orange, Pink & Purple lines)",
+		"ada": false,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": true,
+		"pexp": false,
+		"y": false,
+		"pnk": true,
+		"o": true,
+		"location": {
+			"latitude": "41.879507",
+			"longitude": "-87.626037"
+		}
+	},
+	{
+		"stop_id": "30239",
+		"map_id": "41240",
+		"station_name": "Addison",
+		"station_descriptive_name": "Addison (Blue Line)",
+		"ada": true,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.94738",
+			"longitude": "-87.71906"
+		}
+	},
+	{
+		"stop_id": "30240",
+		"map_id": "41240",
+		"station_name": "Addison",
+		"station_descriptive_name": "Addison (Blue Line)",
+		"ada": true,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.94738",
+			"longitude": "-87.71906"
+		}
+	},
+	{
+		"stop_id": "30277",
+		"map_id": "41440",
+		"station_name": "Addison",
+		"station_descriptive_name": "Addison (Brown Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": true,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.947028",
+			"longitude": "-87.674642"
+		}
+	},
+	{
+		"stop_id": "30278",
+		"map_id": "41440",
+		"station_name": "Addison",
+		"station_descriptive_name": "Addison (Brown Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": true,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.947028",
+			"longitude": "-87.674642"
+		}
+	},
+	{
+		"stop_id": "30273",
+		"map_id": "41420",
+		"station_name": "Addison",
+		"station_descriptive_name": "Addison (Red Line)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.947428",
+			"longitude": "-87.653626"
+		}
+	},
+	{
+		"stop_id": "30274",
+		"map_id": "41420",
+		"station_name": "Addison",
+		"station_descriptive_name": "Addison (Red Line)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.947428",
+			"longitude": "-87.653626"
+		}
+	},
+	{
+		"stop_id": "30229",
+		"map_id": "41200",
+		"station_name": "Argyle",
+		"station_descriptive_name": "Argyle (Red Line)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.973453",
+			"longitude": "-87.65853"
+		}
+	},
+	{
+		"stop_id": "30230",
+		"map_id": "41200",
+		"station_name": "Argyle",
+		"station_descriptive_name": "Argyle (Red Line)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.973453",
+			"longitude": "-87.65853"
+		}
+	},
+	{
+		"stop_id": "30127",
+		"map_id": "40660",
+		"station_name": "Armitage",
+		"station_descriptive_name": "Armitage (Brown & Purple lines)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": true,
+		"p": true,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.918217",
+			"longitude": "-87.652644"
+		}
+	},
+	{
+		"stop_id": "30128",
+		"map_id": "40660",
+		"station_name": "Armitage",
+		"station_descriptive_name": "Armitage (Brown & Purple lines)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": true,
+		"p": true,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.918217",
+			"longitude": "-87.652644"
+		}
+	},
+	{
+		"stop_id": "30032",
+		"map_id": "40170",
+		"station_name": "Ashland",
+		"station_descriptive_name": "Ashland (Green & Pink lines)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": true,
+		"o": false,
+		"location": {
+			"latitude": "41.885269",
+			"longitude": "-87.666969"
+		}
+	},
+	{
+		"stop_id": "30033",
+		"map_id": "40170",
+		"station_name": "Ashland",
+		"station_descriptive_name": "Ashland (Green & Pink lines)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": true,
+		"o": false,
+		"location": {
+			"latitude": "41.885269",
+			"longitude": "-87.666969"
+		}
+	},
+	{
+		"stop_id": "30205",
+		"map_id": "41060",
+		"station_name": "Ashland",
+		"station_descriptive_name": "Ashland (Orange Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": true,
+		"location": {
+			"latitude": "41.839234",
+			"longitude": "-87.665317"
+		}
+	},
+	{
+		"stop_id": "30206",
+		"map_id": "41060",
+		"station_name": "Ashland",
+		"station_descriptive_name": "Ashland (Orange Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": true,
+		"location": {
+			"latitude": "41.839234",
+			"longitude": "-87.665317"
+		}
+	},
+	{
+		"stop_id": "30056",
+		"map_id": "40290",
+		"station_name": "Ashland/63rd",
+		"station_descriptive_name": "Ashland/63rd (Green Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.77886",
+			"longitude": "-87.663766"
+		}
+	},
+	{
+		"stop_id": "30057",
+		"map_id": "40290",
+		"station_name": "Ashland/63rd",
+		"station_descriptive_name": "Ashland/63rd (Green Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.77886",
+			"longitude": "-87.663766"
+		}
+	},
+	{
+		"stop_id": "30001",
+		"map_id": "40010",
+		"station_name": "Austin",
+		"station_descriptive_name": "Austin (Blue Line)",
+		"ada": false,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.870851",
+			"longitude": "-87.776812"
+		}
+	},
+	{
+		"stop_id": "30002",
+		"map_id": "40010",
+		"station_name": "Austin",
+		"station_descriptive_name": "Austin (Blue Line)",
+		"ada": false,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.870851",
+			"longitude": "-87.776812"
+		}
+	},
+	{
+		"stop_id": "30243",
+		"map_id": "41260",
+		"station_name": "Austin",
+		"station_descriptive_name": "Austin (Green Line)",
+		"ada": false,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.887293",
+			"longitude": "-87.774135"
+		}
+	},
+	{
+		"stop_id": "30244",
+		"map_id": "41260",
+		"station_name": "Austin",
+		"station_descriptive_name": "Austin (Green Line)",
+		"ada": false,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.887293",
+			"longitude": "-87.774135"
+		}
+	},
+	{
+		"stop_id": "30012",
+		"map_id": "40060",
+		"station_name": "Belmont",
+		"station_descriptive_name": "Belmont (Blue Line)",
+		"ada": false,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.938132",
+			"longitude": "-87.712359"
+		}
+	},
+	{
+		"stop_id": "30013",
+		"map_id": "40060",
+		"station_name": "Belmont",
+		"station_descriptive_name": "Belmont (Blue Line)",
+		"ada": false,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.938132",
+			"longitude": "-87.712359"
+		}
+	},
+	{
+		"stop_id": "30255",
+		"map_id": "41320",
+		"station_name": "Belmont",
+		"station_descriptive_name": "Belmont (Red, Brown & Purple lines)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.939751",
+			"longitude": "-87.65338"
+		}
+	},
+	{
+		"stop_id": "30256",
+		"map_id": "41320",
+		"station_name": "Belmont",
+		"station_descriptive_name": "Belmont (Red, Brown & Purple lines)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.939751",
+			"longitude": "-87.65338"
+		}
+	},
+	{
+		"stop_id": "30257",
+		"map_id": "41320",
+		"station_name": "Belmont",
+		"station_descriptive_name": "Belmont (Red, Brown & Purple lines)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": true,
+		"p": true,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.939751",
+			"longitude": "-87.65338"
+		}
+	},
+	{
+		"stop_id": "30258",
+		"map_id": "41320",
+		"station_name": "Belmont",
+		"station_descriptive_name": "Belmont (Red, Brown & Purple lines)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": true,
+		"p": true,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.939751",
+			"longitude": "-87.65338"
+		}
+	},
+	{
+		"stop_id": "30066",
+		"map_id": "40340",
+		"station_name": "Berwyn",
+		"station_descriptive_name": "Berwyn (Red Line)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.977984",
+			"longitude": "-87.658668"
+		}
+	},
+	{
+		"stop_id": "30067",
+		"map_id": "40340",
+		"station_name": "Berwyn",
+		"station_descriptive_name": "Berwyn (Red Line)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.977984",
+			"longitude": "-87.658668"
+		}
+	},
+	{
+		"stop_id": "30267",
+		"map_id": "41380",
+		"station_name": "Bryn Mawr",
+		"station_descriptive_name": "Bryn Mawr (Red Line)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.983504",
+			"longitude": "-87.65884"
+		}
+	},
+	{
+		"stop_id": "30268",
+		"map_id": "41380",
+		"station_name": "Bryn Mawr",
+		"station_descriptive_name": "Bryn Mawr (Red Line)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.983504",
+			"longitude": "-87.65884"
+		}
+	},
+	{
+		"stop_id": "30111",
+		"map_id": "40570",
+		"station_name": "California",
+		"station_descriptive_name": "California (Blue Line)",
+		"ada": false,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.921939",
+			"longitude": "-87.69689"
+		}
+	},
+	{
+		"stop_id": "30112",
+		"map_id": "40570",
+		"station_name": "California",
+		"station_descriptive_name": "California (Blue Line)",
+		"ada": false,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.921939",
+			"longitude": "-87.69689"
+		}
+	},
+	{
+		"stop_id": "30265",
+		"map_id": "41360",
+		"station_name": "California",
+		"station_descriptive_name": "California (Green Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.88422",
+			"longitude": "-87.696234"
+		}
+	},
+	{
+		"stop_id": "30266",
+		"map_id": "41360",
+		"station_name": "California",
+		"station_descriptive_name": "California (Green Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.88422",
+			"longitude": "-87.696234"
+		}
+	},
+	{
+		"stop_id": "30086",
+		"map_id": "40440",
+		"station_name": "California",
+		"station_descriptive_name": "California (Pink Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": true,
+		"o": false,
+		"location": {
+			"latitude": "41.854109",
+			"longitude": "-87.694774"
+		}
+	},
+	{
+		"stop_id": "30087",
+		"map_id": "40440",
+		"station_name": "California",
+		"station_descriptive_name": "California (Pink Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": true,
+		"o": false,
+		"location": {
+			"latitude": "41.854109",
+			"longitude": "-87.694774"
+		}
+	},
+	{
+		"stop_id": "30054",
+		"map_id": "40280",
+		"station_name": "Central",
+		"station_descriptive_name": "Central (Green Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.887389",
+			"longitude": "-87.76565"
+		}
+	},
+	{
+		"stop_id": "30055",
+		"map_id": "40280",
+		"station_name": "Central",
+		"station_descriptive_name": "Central (Green Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.887389",
+			"longitude": "-87.76565"
+		}
+	},
+	{
+		"stop_id": "30241",
+		"map_id": "41250",
+		"station_name": "Central",
+		"station_descriptive_name": "Central (Purple Line)",
+		"ada": false,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": true,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "42.063987",
+			"longitude": "-87.685617"
+		}
+	},
+	{
+		"stop_id": "30242",
+		"map_id": "41250",
+		"station_name": "Central",
+		"station_descriptive_name": "Central (Purple Line)",
+		"ada": false,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": true,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "42.063987",
+			"longitude": "-87.685617"
+		}
+	},
+	{
+		"stop_id": "30151",
+		"map_id": "40780",
+		"station_name": "Central Park",
+		"station_descriptive_name": "Central Park (Pink Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": true,
+		"o": false,
+		"location": {
+			"latitude": "41.853839",
+			"longitude": "-87.714842"
+		}
+	},
+	{
+		"stop_id": "30152",
+		"map_id": "40780",
+		"station_name": "Central Park",
+		"station_descriptive_name": "Central Park (Pink Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": true,
+		"o": false,
+		"location": {
+			"latitude": "41.853839",
+			"longitude": "-87.714842"
+		}
+	},
+	{
+		"stop_id": "30193",
+		"map_id": "41000",
+		"station_name": "Cermak-Chinatown",
+		"station_descriptive_name": "Cermak-Chinatown (Red Line)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.853206",
+			"longitude": "-87.630968"
+		}
+	},
+	{
+		"stop_id": "30194",
+		"map_id": "41000",
+		"station_name": "Cermak-Chinatown",
+		"station_descriptive_name": "Cermak-Chinatown (Red Line)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.853206",
+			"longitude": "-87.630968"
+		}
+	},
+	{
+		"stop_id": "30381",
+		"map_id": "41690",
+		"station_name": "Cermak-McCormick Place",
+		"station_descriptive_name": "Cermak-McCormick Place (Green Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.853115",
+			"longitude": "-87.626402"
+		}
+	},
+	{
+		"stop_id": "30382",
+		"map_id": "41690",
+		"station_name": "Cermak-McCormick Place",
+		"station_descriptive_name": "Cermak-McCormick Place (Green Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.853115",
+			"longitude": "-87.626402"
+		}
+	},
+	{
+		"stop_id": "30271",
+		"map_id": "41410",
+		"station_name": "Chicago",
+		"station_descriptive_name": "Chicago (Blue Line)",
+		"ada": false,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.896075",
+			"longitude": "-87.655214"
+		}
+	},
+	{
+		"stop_id": "30272",
+		"map_id": "41410",
+		"station_name": "Chicago",
+		"station_descriptive_name": "Chicago (Blue Line)",
+		"ada": false,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.896075",
+			"longitude": "-87.655214"
+		}
+	},
+	{
+		"stop_id": "30137",
+		"map_id": "40710",
+		"station_name": "Chicago",
+		"station_descriptive_name": "Chicago (Brown & Purple lines)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": true,
+		"p": true,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.89681",
+			"longitude": "-87.635924"
+		}
+	},
+	{
+		"stop_id": "30138",
+		"map_id": "40710",
+		"station_name": "Chicago",
+		"station_descriptive_name": "Chicago (Brown & Purple lines)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": true,
+		"p": true,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.89681",
+			"longitude": "-87.635924"
+		}
+	},
+	{
+		"stop_id": "30279",
+		"map_id": "41450",
+		"station_name": "Chicago",
+		"station_descriptive_name": "Chicago (Red Line)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.896671",
+			"longitude": "-87.628176"
+		}
+	},
+	{
+		"stop_id": "30280",
+		"map_id": "41450",
+		"station_name": "Chicago",
+		"station_descriptive_name": "Chicago (Red Line)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.896671",
+			"longitude": "-87.628176"
+		}
+	},
+	{
+		"stop_id": "30187",
+		"map_id": "40970",
+		"station_name": "Cicero",
+		"station_descriptive_name": "Cicero (Blue Line)",
+		"ada": false,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.871574",
+			"longitude": "-87.745154"
+		}
+	},
+	{
+		"stop_id": "30188",
+		"map_id": "40970",
+		"station_name": "Cicero",
+		"station_descriptive_name": "Cicero (Blue Line)",
+		"ada": false,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.871574",
+			"longitude": "-87.745154"
+		}
+	},
+	{
+		"stop_id": "30009",
+		"map_id": "40480",
+		"station_name": "Cicero",
+		"station_descriptive_name": "Cicero (Green Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.886519",
+			"longitude": "-87.744698"
+		}
+	},
+	{
+		"stop_id": "30094",
+		"map_id": "40480",
+		"station_name": "Cicero",
+		"station_descriptive_name": "Cicero (Green Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.886519",
+			"longitude": "-87.744698"
+		}
+	},
+	{
+		"stop_id": "30082",
+		"map_id": "40420",
+		"station_name": "Cicero",
+		"station_descriptive_name": "Cicero (Pink Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": true,
+		"o": false,
+		"location": {
+			"latitude": "41.85182",
+			"longitude": "-87.745336"
+		}
+	},
+	{
+		"stop_id": "30083",
+		"map_id": "40420",
+		"station_name": "Cicero",
+		"station_descriptive_name": "Cicero (Pink Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": true,
+		"o": false,
+		"location": {
+			"latitude": "41.85182",
+			"longitude": "-87.745336"
+		}
+	},
+	{
+		"stop_id": "30121",
+		"map_id": "40630",
+		"station_name": "Clark/Division",
+		"station_descriptive_name": "Clark/Division (Red Line)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.90392",
+			"longitude": "-87.631412"
+		}
+	},
+	{
+		"stop_id": "30122",
+		"map_id": "40630",
+		"station_name": "Clark/Division",
+		"station_descriptive_name": "Clark/Division (Red Line)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.90392",
+			"longitude": "-87.631412"
+		}
+	},
+	{
+		"stop_id": "30074",
+		"map_id": "40380",
+		"station_name": "Clark/Lake",
+		"station_descriptive_name": "Clark/Lake (Blue, Brown, Green, Orange, Purple & Pink lines)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": true,
+		"pexp": false,
+		"y": false,
+		"pnk": true,
+		"o": true,
+		"location": {
+			"latitude": "41.885737",
+			"longitude": "-87.630886"
+		}
+	},
+	{
+		"stop_id": "30075",
+		"map_id": "40380",
+		"station_name": "Clark/Lake",
+		"station_descriptive_name": "Clark/Lake (Blue, Brown, Green, Orange, Purple & Pink lines)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": true,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.885737",
+			"longitude": "-87.630886"
+		}
+	},
+	{
+		"stop_id": "30374",
+		"map_id": "40380",
+		"station_name": "Clark/Lake",
+		"station_descriptive_name": "Clark/Lake (Blue, Brown, Green, Orange, Purple & Pink lines)",
+		"ada": true,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.885737",
+			"longitude": "-87.630886"
+		}
+	},
+	{
+		"stop_id": "30375",
+		"map_id": "40380",
+		"station_name": "Clark/Lake",
+		"station_descriptive_name": "Clark/Lake (Blue, Brown, Green, Orange, Purple & Pink lines)",
+		"ada": true,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.885737",
+			"longitude": "-87.630886"
+		}
+	},
+	{
+		"stop_id": "30084",
+		"map_id": "40430",
+		"station_name": "Clinton",
+		"station_descriptive_name": "Clinton (Blue Line)",
+		"ada": false,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.875539",
+			"longitude": "-87.640984"
+		}
+	},
+	{
+		"stop_id": "30085",
+		"map_id": "40430",
+		"station_name": "Clinton",
+		"station_descriptive_name": "Clinton (Blue Line)",
+		"ada": false,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.875539",
+			"longitude": "-87.640984"
+		}
+	},
+	{
+		"stop_id": "30221",
+		"map_id": "41160",
+		"station_name": "Clinton",
+		"station_descriptive_name": "Clinton (Green & Pink lines)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": true,
+		"o": false,
+		"location": {
+			"latitude": "41.885678",
+			"longitude": "-87.641782"
+		}
+	},
+	{
+		"stop_id": "30222",
+		"map_id": "41160",
+		"station_name": "Clinton",
+		"station_descriptive_name": "Clinton (Green & Pink lines)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": true,
+		"o": false,
+		"location": {
+			"latitude": "41.885678",
+			"longitude": "-87.641782"
+		}
+	},
+	{
+		"stop_id": "30291",
+		"map_id": "41670",
+		"station_name": "Conservatory",
+		"station_descriptive_name": "Conservatory (Green Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.884904",
+			"longitude": "-87.716523"
+		}
+	},
+	{
+		"stop_id": "30292",
+		"map_id": "41670",
+		"station_name": "Conservatory",
+		"station_descriptive_name": "Conservatory (Green Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.884904",
+			"longitude": "-87.716523"
+		}
+	},
+	{
+		"stop_id": "30139",
+		"map_id": "40720",
+		"station_name": "Cottage Grove",
+		"station_descriptive_name": "Cottage Grove (Green Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.780309",
+			"longitude": "-87.605857"
+		}
+	},
+	{
+		"stop_id": "30140",
+		"map_id": "40720",
+		"station_name": "Cottage Grove",
+		"station_descriptive_name": "Cottage Grove (Green Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.780309",
+			"longitude": "-87.605857"
+		}
+	},
+	{
+		"stop_id": "30044",
+		"map_id": "40230",
+		"station_name": "Cumberland",
+		"station_descriptive_name": "Cumberland (Blue Line)",
+		"ada": true,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.984246",
+			"longitude": "-87.838028"
+		}
+	},
+	{
+		"stop_id": "30045",
+		"map_id": "40230",
+		"station_name": "Cumberland",
+		"station_descriptive_name": "Cumberland (Blue Line)",
+		"ada": true,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.984246",
+			"longitude": "-87.838028"
+		}
+	},
+	{
+		"stop_id": "30115",
+		"map_id": "40590",
+		"station_name": "Damen",
+		"station_descriptive_name": "Damen (Blue Line)",
+		"ada": false,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.909744",
+			"longitude": "-87.677437"
+		}
+	},
+	{
+		"stop_id": "30116",
+		"map_id": "40590",
+		"station_name": "Damen",
+		"station_descriptive_name": "Damen (Blue Line)",
+		"ada": false,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.909744",
+			"longitude": "-87.677437"
+		}
+	},
+	{
+		"stop_id": "30018",
+		"map_id": "40090",
+		"station_name": "Damen",
+		"station_descriptive_name": "Damen (Brown Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": true,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.966286",
+			"longitude": "-87.678639"
+		}
+	},
+	{
+		"stop_id": "30019",
+		"map_id": "40090",
+		"station_name": "Damen",
+		"station_descriptive_name": "Damen (Brown Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": true,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.966286",
+			"longitude": "-87.678639"
+		}
+	},
+	{
+		"stop_id": "30387",
+		"map_id": "41710",
+		"station_name": "Damen",
+		"station_descriptive_name": "Damen (Green Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.88497405",
+			"longitude": "-87.67689149"
+		}
+	},
+	{
+		"stop_id": "30388",
+		"map_id": "41710",
+		"station_name": "Damen",
+		"station_descriptive_name": "Damen (Green Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.88497405",
+			"longitude": "-87.67689149"
+		}
+	},
+	{
+		"stop_id": "30040",
+		"map_id": "40210",
+		"station_name": "Damen",
+		"station_descriptive_name": "Damen (Pink Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": true,
+		"o": false,
+		"location": {
+			"latitude": "41.854517",
+			"longitude": "-87.675975"
+		}
+	},
+	{
+		"stop_id": "30041",
+		"map_id": "40210",
+		"station_name": "Damen",
+		"station_descriptive_name": "Damen (Pink Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": true,
+		"o": false,
+		"location": {
+			"latitude": "41.854517",
+			"longitude": "-87.675975"
+		}
+	},
+	{
+		"stop_id": "30010",
+		"map_id": "40050",
+		"station_name": "Davis",
+		"station_descriptive_name": "Davis (Purple Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": true,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "42.04771",
+			"longitude": "-87.683543"
+		}
+	},
+	{
+		"stop_id": "30011",
+		"map_id": "40050",
+		"station_name": "Davis",
+		"station_descriptive_name": "Davis (Purple Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": true,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "42.04771",
+			"longitude": "-87.683543"
+		}
+	},
+	{
+		"stop_id": "30133",
+		"map_id": "40690",
+		"station_name": "Dempster",
+		"station_descriptive_name": "Dempster (Purple Line)",
+		"ada": false,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": true,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "42.041655",
+			"longitude": "-87.681602"
+		}
+	},
+	{
+		"stop_id": "30134",
+		"map_id": "40690",
+		"station_name": "Dempster",
+		"station_descriptive_name": "Dempster (Purple Line)",
+		"ada": false,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": true,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "42.041655",
+			"longitude": "-87.681602"
+		}
+	},
+	{
+		"stop_id": "30026",
+		"map_id": "40140",
+		"station_name": "Dempster-Skokie",
+		"station_descriptive_name": "Dempster-Skokie (Yellow Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": true,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "42.038951",
+			"longitude": "-87.751919"
+		}
+	},
+	{
+		"stop_id": "30027",
+		"map_id": "40140",
+		"station_name": "Dempster-Skokie",
+		"station_descriptive_name": "Dempster-Skokie (Yellow Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": true,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "42.038951",
+			"longitude": "-87.751919"
+		}
+	},
+	{
+		"stop_id": "30103",
+		"map_id": "40530",
+		"station_name": "Diversey",
+		"station_descriptive_name": "Diversey (Brown & Purple lines)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": true,
+		"p": true,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.932732",
+			"longitude": "-87.653131"
+		}
+	},
+	{
+		"stop_id": "30104",
+		"map_id": "40530",
+		"station_name": "Diversey",
+		"station_descriptive_name": "Diversey (Brown & Purple lines)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": true,
+		"p": true,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.932732",
+			"longitude": "-87.653131"
+		}
+	},
+	{
+		"stop_id": "30062",
+		"map_id": "40320",
+		"station_name": "Division",
+		"station_descriptive_name": "Division (Blue Line)",
+		"ada": false,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.903355",
+			"longitude": "-87.666496"
+		}
+	},
+	{
+		"stop_id": "30063",
+		"map_id": "40320",
+		"station_name": "Division",
+		"station_descriptive_name": "Division (Blue Line)",
+		"ada": false,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.903355",
+			"longitude": "-87.666496"
+		}
+	},
+	{
+		"stop_id": "30076",
+		"map_id": "40390",
+		"station_name": "Forest Park",
+		"station_descriptive_name": "Forest Park (Blue Line)",
+		"ada": true,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.874257",
+			"longitude": "-87.817318"
+		}
+	},
+	{
+		"stop_id": "30077",
+		"map_id": "40390",
+		"station_name": "Forest Park",
+		"station_descriptive_name": "Forest Park (Blue Line)",
+		"ada": true,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.874257",
+			"longitude": "-87.817318"
+		}
+	},
+	{
+		"stop_id": "30101",
+		"map_id": "40520",
+		"station_name": "Foster",
+		"station_descriptive_name": "Foster (Purple Line)",
+		"ada": false,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": true,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "42.05416",
+			"longitude": "-87.68356"
+		}
+	},
+	{
+		"stop_id": "30102",
+		"map_id": "40520",
+		"station_name": "Foster",
+		"station_descriptive_name": "Foster (Purple Line)",
+		"ada": false,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": true,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "42.05416",
+			"longitude": "-87.68356"
+		}
+	},
+	{
+		"stop_id": "30167",
+		"map_id": "40870",
+		"station_name": "Francisco",
+		"station_descriptive_name": "Francisco (Brown Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": true,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.966046",
+			"longitude": "-87.701644"
+		}
+	},
+	{
+		"stop_id": "30168",
+		"map_id": "40870",
+		"station_name": "Francisco",
+		"station_descriptive_name": "Francisco (Brown Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": true,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.966046",
+			"longitude": "-87.701644"
+		}
+	},
+	{
+		"stop_id": "30233",
+		"map_id": "41220",
+		"station_name": "Fullerton",
+		"station_descriptive_name": "Fullerton (Red, Brown & Purple lines)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.925051",
+			"longitude": "-87.652866"
+		}
+	},
+	{
+		"stop_id": "30234",
+		"map_id": "41220",
+		"station_name": "Fullerton",
+		"station_descriptive_name": "Fullerton (Red, Brown & Purple lines)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.925051",
+			"longitude": "-87.652866"
+		}
+	},
+	{
+		"stop_id": "30235",
+		"map_id": "41220",
+		"station_name": "Fullerton",
+		"station_descriptive_name": "Fullerton (Red, Brown & Purple lines)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": true,
+		"p": true,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.925051",
+			"longitude": "-87.652866"
+		}
+	},
+	{
+		"stop_id": "30236",
+		"map_id": "41220",
+		"station_name": "Fullerton",
+		"station_descriptive_name": "Fullerton (Red, Brown & Purple lines)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": true,
+		"p": true,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.925051",
+			"longitude": "-87.652866"
+		}
+	},
+	{
+		"stop_id": "30099",
+		"map_id": "40510",
+		"station_name": "Garfield",
+		"station_descriptive_name": "Garfield (Green Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.795172",
+			"longitude": "-87.618327"
+		}
+	},
+	{
+		"stop_id": "30100",
+		"map_id": "40510",
+		"station_name": "Garfield",
+		"station_descriptive_name": "Garfield (Green Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.795172",
+			"longitude": "-87.618327"
+		}
+	},
+	{
+		"stop_id": "30223",
+		"map_id": "41170",
+		"station_name": "Garfield",
+		"station_descriptive_name": "Garfield (Red Line)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.79542",
+			"longitude": "-87.631157"
+		}
+	},
+	{
+		"stop_id": "30224",
+		"map_id": "41170",
+		"station_name": "Garfield",
+		"station_descriptive_name": "Garfield (Red Line)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.79542",
+			"longitude": "-87.631157"
+		}
+	},
+	{
+		"stop_id": "30095",
+		"map_id": "40490",
+		"station_name": "Grand",
+		"station_descriptive_name": "Grand (Blue Line)",
+		"ada": false,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.891189",
+			"longitude": "-87.647578"
+		}
+	},
+	{
+		"stop_id": "30096",
+		"map_id": "40490",
+		"station_name": "Grand",
+		"station_descriptive_name": "Grand (Blue Line)",
+		"ada": false,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.891189",
+			"longitude": "-87.647578"
+		}
+	},
+	{
+		"stop_id": "30064",
+		"map_id": "40330",
+		"station_name": "Grand",
+		"station_descriptive_name": "Grand (Red Line)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.891665",
+			"longitude": "-87.628021"
+		}
+	},
+	{
+		"stop_id": "30065",
+		"map_id": "40330",
+		"station_name": "Grand",
+		"station_descriptive_name": "Grand (Red Line)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.891665",
+			"longitude": "-87.628021"
+		}
+	},
+	{
+		"stop_id": "30147",
+		"map_id": "40760",
+		"station_name": "Granville",
+		"station_descriptive_name": "Granville (Red Line)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.993664",
+			"longitude": "-87.659202"
+		}
+	},
+	{
+		"stop_id": "30148",
+		"map_id": "40760",
+		"station_name": "Granville",
+		"station_descriptive_name": "Granville (Red Line)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.993664",
+			"longitude": "-87.659202"
+		}
+	},
+	{
+		"stop_id": "30183",
+		"map_id": "40940",
+		"station_name": "Halsted",
+		"station_descriptive_name": "Halsted (Green Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.778943",
+			"longitude": "-87.644244"
+		}
+	},
+	{
+		"stop_id": "30184",
+		"map_id": "40940",
+		"station_name": "Halsted",
+		"station_descriptive_name": "Halsted (Green Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.778943",
+			"longitude": "-87.644244"
+		}
+	},
+	{
+		"stop_id": "30215",
+		"map_id": "41130",
+		"station_name": "Halsted",
+		"station_descriptive_name": "Halsted (Orange Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": true,
+		"location": {
+			"latitude": "41.84678",
+			"longitude": "-87.648088"
+		}
+	},
+	{
+		"stop_id": "30216",
+		"map_id": "41130",
+		"station_name": "Halsted",
+		"station_descriptive_name": "Halsted (Orange Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": true,
+		"location": {
+			"latitude": "41.84678",
+			"longitude": "-87.648088"
+		}
+	},
+	{
+		"stop_id": "30189",
+		"map_id": "40980",
+		"station_name": "Harlem",
+		"station_descriptive_name": "Harlem (Blue Line - Forest Park Branch)",
+		"ada": false,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.87349",
+			"longitude": "-87.806961"
+		}
+	},
+	{
+		"stop_id": "30190",
+		"map_id": "40980",
+		"station_name": "Harlem",
+		"station_descriptive_name": "Harlem (Blue Line - Forest Park Branch)",
+		"ada": false,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.87349",
+			"longitude": "-87.806961"
+		}
+	},
+	{
+		"stop_id": "30145",
+		"map_id": "40750",
+		"station_name": "Harlem",
+		"station_descriptive_name": "Harlem (Blue Line - O'Hare Branch)",
+		"ada": true,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.98227",
+			"longitude": "-87.8089"
+		}
+	},
+	{
+		"stop_id": "30146",
+		"map_id": "40750",
+		"station_name": "Harlem",
+		"station_descriptive_name": "Harlem (Blue Line - O'Hare Branch)",
+		"ada": true,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.98227",
+			"longitude": "-87.8089"
+		}
+	},
+	{
+		"stop_id": "30003",
+		"map_id": "40020",
+		"station_name": "Harlem/Lake",
+		"station_descriptive_name": "Harlem/Lake (Green Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.886848",
+			"longitude": "-87.803176"
+		}
+	},
+	{
+		"stop_id": "30004",
+		"map_id": "40020",
+		"station_name": "Harlem/Lake",
+		"station_descriptive_name": "Harlem/Lake (Green Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.886848",
+			"longitude": "-87.803176"
+		}
+	},
+	{
+		"stop_id": "30165",
+		"map_id": "40850",
+		"station_name": "Harold Washington Library-State/Van Buren",
+		"station_descriptive_name": "Harold Washington Library-State/Van Buren (Brown, Orange, Purple & Pink lines)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": true,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.876862",
+			"longitude": "-87.628196"
+		}
+	},
+	{
+		"stop_id": "30166",
+		"map_id": "40850",
+		"station_name": "Harold Washington Library-State/Van Buren",
+		"station_descriptive_name": "Harold Washington Library-State/Van Buren (Brown, Orange, Purple & Pink lines)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": true,
+		"pexp": false,
+		"y": false,
+		"pnk": true,
+		"o": true,
+		"location": {
+			"latitude": "41.876862",
+			"longitude": "-87.628196"
+		}
+	},
+	{
+		"stop_id": "30285",
+		"map_id": "41490",
+		"station_name": "Harrison",
+		"station_descriptive_name": "Harrison (Red Line)",
+		"ada": false,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.874039",
+			"longitude": "-87.627479"
+		}
+	},
+	{
+		"stop_id": "30286",
+		"map_id": "41490",
+		"station_name": "Harrison",
+		"station_descriptive_name": "Harrison (Red Line)",
+		"ada": false,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.874039",
+			"longitude": "-87.627479"
+		}
+	},
+	{
+		"stop_id": "30173",
+		"map_id": "40900",
+		"station_name": "Howard",
+		"station_descriptive_name": "Howard (Red, Purple & Yellow lines)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "42.019063",
+			"longitude": "-87.672892"
+		}
+	},
+	{
+		"stop_id": "30174",
+		"map_id": "40900",
+		"station_name": "Howard",
+		"station_descriptive_name": "Howard (Red, Purple & Yellow lines)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "42.019063",
+			"longitude": "-87.672892"
+		}
+	},
+	{
+		"stop_id": "30175",
+		"map_id": "40900",
+		"station_name": "Howard",
+		"station_descriptive_name": "Howard (Red, Purple & Yellow lines)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": true,
+		"pexp": false,
+		"y": true,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "42.019063",
+			"longitude": "-87.672892"
+		}
+	},
+	{
+		"stop_id": "30176",
+		"map_id": "40900",
+		"station_name": "Howard",
+		"station_descriptive_name": "Howard (Red, Purple & Yellow lines)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": true,
+		"pexp": false,
+		"y": true,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "42.019063",
+			"longitude": "-87.672892"
+		}
+	},
+	{
+		"stop_id": "30157",
+		"map_id": "40810",
+		"station_name": "Illinois Medical District",
+		"station_descriptive_name": "Illinois Medical District (Blue Line)",
+		"ada": true,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.875706",
+			"longitude": "-87.673932"
+		}
+	},
+	{
+		"stop_id": "30158",
+		"map_id": "40810",
+		"station_name": "Illinois Medical District",
+		"station_descriptive_name": "Illinois Medical District (Blue Line)",
+		"ada": true,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.875706",
+			"longitude": "-87.673932"
+		}
+	},
+	{
+		"stop_id": "30058",
+		"map_id": "40300",
+		"station_name": "Indiana",
+		"station_descriptive_name": "Indiana (Green Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.821732",
+			"longitude": "-87.621371"
+		}
+	},
+	{
+		"stop_id": "30059",
+		"map_id": "40300",
+		"station_name": "Indiana",
+		"station_descriptive_name": "Indiana (Green Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.821732",
+			"longitude": "-87.621371"
+		}
+	},
+	{
+		"stop_id": "30107",
+		"map_id": "40550",
+		"station_name": "Irving Park",
+		"station_descriptive_name": "Irving Park (Blue Line)",
+		"ada": false,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.952925",
+			"longitude": "-87.729229"
+		}
+	},
+	{
+		"stop_id": "30108",
+		"map_id": "40550",
+		"station_name": "Irving Park",
+		"station_descriptive_name": "Irving Park (Blue Line)",
+		"ada": false,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.952925",
+			"longitude": "-87.729229"
+		}
+	},
+	{
+		"stop_id": "30281",
+		"map_id": "41460",
+		"station_name": "Irving Park",
+		"station_descriptive_name": "Irving Park (Brown Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": true,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.954521",
+			"longitude": "-87.674868"
+		}
+	},
+	{
+		"stop_id": "30282",
+		"map_id": "41460",
+		"station_name": "Irving Park",
+		"station_descriptive_name": "Irving Park (Brown Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": true,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.954521",
+			"longitude": "-87.674868"
+		}
+	},
+	{
+		"stop_id": "30014",
+		"map_id": "40070",
+		"station_name": "Jackson",
+		"station_descriptive_name": "Jackson (Blue Line)",
+		"ada": true,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.878183",
+			"longitude": "-87.629296"
+		}
+	},
+	{
+		"stop_id": "30015",
+		"map_id": "40070",
+		"station_name": "Jackson",
+		"station_descriptive_name": "Jackson (Blue Line)",
+		"ada": true,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.878183",
+			"longitude": "-87.629296"
+		}
+	},
+	{
+		"stop_id": "30109",
+		"map_id": "40560",
+		"station_name": "Jackson",
+		"station_descriptive_name": "Jackson (Red Line)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.878153",
+			"longitude": "-87.627596"
+		}
+	},
+	{
+		"stop_id": "30110",
+		"map_id": "40560",
+		"station_name": "Jackson",
+		"station_descriptive_name": "Jackson (Red Line)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.878153",
+			"longitude": "-87.627596"
+		}
+	},
+	{
+		"stop_id": "30227",
+		"map_id": "41190",
+		"station_name": "Jarvis",
+		"station_descriptive_name": "Jarvis (Red Line)",
+		"ada": false,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "42.015876",
+			"longitude": "-87.669092"
+		}
+	},
+	{
+		"stop_id": "30228",
+		"map_id": "41190",
+		"station_name": "Jarvis",
+		"station_descriptive_name": "Jarvis (Red Line)",
+		"ada": false,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "42.015876",
+			"longitude": "-87.669092"
+		}
+	},
+	{
+		"stop_id": "30247",
+		"map_id": "41280",
+		"station_name": "Jefferson Park",
+		"station_descriptive_name": "Jefferson Park (Blue Line)",
+		"ada": true,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.970634",
+			"longitude": "-87.760892"
+		}
+	},
+	{
+		"stop_id": "30248",
+		"map_id": "41280",
+		"station_name": "Jefferson Park",
+		"station_descriptive_name": "Jefferson Park (Blue Line)",
+		"ada": true,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.970634",
+			"longitude": "-87.760892"
+		}
+	},
+	{
+		"stop_id": "30225",
+		"map_id": "41180",
+		"station_name": "Kedzie",
+		"station_descriptive_name": "Kedzie (Brown Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": true,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.965996",
+			"longitude": "-87.708821"
+		}
+	},
+	{
+		"stop_id": "30226",
+		"map_id": "41180",
+		"station_name": "Kedzie",
+		"station_descriptive_name": "Kedzie (Brown Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": true,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.965996",
+			"longitude": "-87.708821"
+		}
+	},
+	{
+		"stop_id": "30207",
+		"map_id": "41070",
+		"station_name": "Kedzie",
+		"station_descriptive_name": "Kedzie (Green Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.884321",
+			"longitude": "-87.706155"
+		}
+	},
+	{
+		"stop_id": "30208",
+		"map_id": "41070",
+		"station_name": "Kedzie",
+		"station_descriptive_name": "Kedzie (Green Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.884321",
+			"longitude": "-87.706155"
+		}
+	},
+	{
+		"stop_id": "30219",
+		"map_id": "41150",
+		"station_name": "Kedzie",
+		"station_descriptive_name": "Kedzie (Orange Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": true,
+		"location": {
+			"latitude": "41.804236",
+			"longitude": "-87.704406"
+		}
+	},
+	{
+		"stop_id": "30220",
+		"map_id": "41150",
+		"station_name": "Kedzie",
+		"station_descriptive_name": "Kedzie (Orange Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": true,
+		"location": {
+			"latitude": "41.804236",
+			"longitude": "-87.704406"
+		}
+	},
+	{
+		"stop_id": "30201",
+		"map_id": "41040",
+		"station_name": "Kedzie",
+		"station_descriptive_name": "Kedzie (Pink Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": true,
+		"o": false,
+		"location": {
+			"latitude": "41.853964",
+			"longitude": "-87.705408"
+		}
+	},
+	{
+		"stop_id": "30202",
+		"map_id": "41040",
+		"station_name": "Kedzie",
+		"station_descriptive_name": "Kedzie (Pink Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": true,
+		"o": false,
+		"location": {
+			"latitude": "41.853964",
+			"longitude": "-87.705408"
+		}
+	},
+	{
+		"stop_id": "30048",
+		"map_id": "40250",
+		"station_name": "Kedzie-Homan",
+		"station_descriptive_name": "Kedzie-Homan (Blue Line)",
+		"ada": true,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.874341",
+			"longitude": "-87.70604"
+		}
+	},
+	{
+		"stop_id": "30049",
+		"map_id": "40250",
+		"station_name": "Kedzie-Homan",
+		"station_descriptive_name": "Kedzie-Homan (Blue Line)",
+		"ada": true,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.874341",
+			"longitude": "-87.70604"
+		}
+	},
+	{
+		"stop_id": "30249",
+		"map_id": "41290",
+		"station_name": "Kimball",
+		"station_descriptive_name": "Kimball (Brown Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": true,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.967901",
+			"longitude": "-87.713065"
+		}
+	},
+	{
+		"stop_id": "30250",
+		"map_id": "41290",
+		"station_name": "Kimball",
+		"station_descriptive_name": "Kimball (Brown Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": true,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.967901",
+			"longitude": "-87.713065"
+		}
+	},
+	{
+		"stop_id": "30217",
+		"map_id": "41140",
+		"station_name": "King Drive",
+		"station_descriptive_name": "King Drive (Green Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.78013",
+			"longitude": "-87.615546"
+		}
+	},
+	{
+		"stop_id": "30218",
+		"map_id": "41140",
+		"station_name": "King Drive",
+		"station_descriptive_name": "King Drive (Green Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.78013",
+			"longitude": "-87.615546"
+		}
+	},
+	{
+		"stop_id": "30117",
+		"map_id": "40600",
+		"station_name": "Kostner",
+		"station_descriptive_name": "Kostner (Pink Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": true,
+		"o": false,
+		"location": {
+			"latitude": "41.853751",
+			"longitude": "-87.733258"
+		}
+	},
+	{
+		"stop_id": "30118",
+		"map_id": "40600",
+		"station_name": "Kostner",
+		"station_descriptive_name": "Kostner (Pink Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": true,
+		"o": false,
+		"location": {
+			"latitude": "41.853751",
+			"longitude": "-87.733258"
+		}
+	},
+	{
+		"stop_id": "30289",
+		"map_id": "41660",
+		"station_name": "Lake",
+		"station_descriptive_name": "Lake (Red Line)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.884809",
+			"longitude": "-87.627813"
+		}
+	},
+	{
+		"stop_id": "30290",
+		"map_id": "41660",
+		"station_name": "Lake",
+		"station_descriptive_name": "Lake (Red Line)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.884809",
+			"longitude": "-87.627813"
+		}
+	},
+	{
+		"stop_id": "30135",
+		"map_id": "40700",
+		"station_name": "Laramie",
+		"station_descriptive_name": "Laramie (Green Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.887163",
+			"longitude": "-87.754986"
+		}
+	},
+	{
+		"stop_id": "30136",
+		"map_id": "40700",
+		"station_name": "Laramie",
+		"station_descriptive_name": "Laramie (Green Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.887163",
+			"longitude": "-87.754986"
+		}
+	},
+	{
+		"stop_id": "30261",
+		"map_id": "41340",
+		"station_name": "LaSalle",
+		"station_descriptive_name": "LaSalle (Blue Line)",
+		"ada": false,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.875568",
+			"longitude": "-87.631722"
+		}
+	},
+	{
+		"stop_id": "30262",
+		"map_id": "41340",
+		"station_name": "LaSalle",
+		"station_descriptive_name": "LaSalle (Blue Line)",
+		"ada": false,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.875568",
+			"longitude": "-87.631722"
+		}
+	},
+	{
+		"stop_id": "30030",
+		"map_id": "40160",
+		"station_name": "LaSalle/Van Buren",
+		"station_descriptive_name": "LaSalle/Van Buren (Brown, Orange, Purple & Pink lines)",
+		"ada": false,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": true,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.8768",
+			"longitude": "-87.631739"
+		}
+	},
+	{
+		"stop_id": "30031",
+		"map_id": "40160",
+		"station_name": "LaSalle/Van Buren",
+		"station_descriptive_name": "LaSalle/Van Buren (Brown, Orange, Purple & Pink lines)",
+		"ada": false,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": true,
+		"pexp": false,
+		"y": false,
+		"pnk": true,
+		"o": true,
+		"location": {
+			"latitude": "41.8768",
+			"longitude": "-87.631739"
+		}
+	},
+	{
+		"stop_id": "30149",
+		"map_id": "40770",
+		"station_name": "Lawrence",
+		"station_descriptive_name": "Lawrence (Red Line)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.969139",
+			"longitude": "-87.658493"
+		}
+	},
+	{
+		"stop_id": "30150",
+		"map_id": "40770",
+		"station_name": "Lawrence",
+		"station_descriptive_name": "Lawrence (Red Line)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.969139",
+			"longitude": "-87.658493"
+		}
+	},
+	{
+		"stop_id": "30203",
+		"map_id": "41050",
+		"station_name": "Linden",
+		"station_descriptive_name": "Linden (Purple Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": true,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "42.073153",
+			"longitude": "-87.69073"
+		}
+	},
+	{
+		"stop_id": "30204",
+		"map_id": "41050",
+		"station_name": "Linden",
+		"station_descriptive_name": "Linden (Purple Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": true,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "42.073153",
+			"longitude": "-87.69073"
+		}
+	},
+	{
+		"stop_id": "30197",
+		"map_id": "41020",
+		"station_name": "Logan Square",
+		"station_descriptive_name": "Logan Square (Blue Line)",
+		"ada": true,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.929728",
+			"longitude": "-87.708541"
+		}
+	},
+	{
+		"stop_id": "30198",
+		"map_id": "41020",
+		"station_name": "Logan Square",
+		"station_descriptive_name": "Logan Square (Blue Line)",
+		"ada": true,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.929728",
+			"longitude": "-87.708541"
+		}
+	},
+	{
+		"stop_id": "30251",
+		"map_id": "41300",
+		"station_name": "Loyola",
+		"station_descriptive_name": "Loyola (Red Line)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "42.001073",
+			"longitude": "-87.661061"
+		}
+	},
+	{
+		"stop_id": "30252",
+		"map_id": "41300",
+		"station_name": "Loyola",
+		"station_descriptive_name": "Loyola (Red Line)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "42.001073",
+			"longitude": "-87.661061"
+		}
+	},
+	{
+		"stop_id": "30052",
+		"map_id": "40270",
+		"station_name": "Main",
+		"station_descriptive_name": "Main (Purple Line)",
+		"ada": false,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": true,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "42.033456",
+			"longitude": "-87.679538"
+		}
+	},
+	{
+		"stop_id": "30053",
+		"map_id": "40270",
+		"station_name": "Main",
+		"station_descriptive_name": "Main (Purple Line)",
+		"ada": false,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": true,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "42.033456",
+			"longitude": "-87.679538"
+		}
+	},
+	{
+		"stop_id": "30090",
+		"map_id": "40460",
+		"station_name": "Merchandise Mart",
+		"station_descriptive_name": "Merchandise Mart (Brown & Purple lines)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": true,
+		"p": true,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.888969",
+			"longitude": "-87.633924"
+		}
+	},
+	{
+		"stop_id": "30091",
+		"map_id": "40460",
+		"station_name": "Merchandise Mart",
+		"station_descriptive_name": "Merchandise Mart (Brown & Purple lines)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": true,
+		"p": true,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.888969",
+			"longitude": "-87.633924"
+		}
+	},
+	{
+		"stop_id": "30181",
+		"map_id": "40930",
+		"station_name": "Midway",
+		"station_descriptive_name": "Midway (Orange Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": true,
+		"location": {
+			"latitude": "41.78661",
+			"longitude": "-87.737875"
+		}
+	},
+	{
+		"stop_id": "30182",
+		"map_id": "40930",
+		"station_name": "Midway",
+		"station_descriptive_name": "Midway (Orange Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": true,
+		"location": {
+			"latitude": "41.78661",
+			"longitude": "-87.737875"
+		}
+	},
+	{
+		"stop_id": "30153",
+		"map_id": "40790",
+		"station_name": "Monroe",
+		"station_descriptive_name": "Monroe (Blue Line)",
+		"ada": false,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.880703",
+			"longitude": "-87.629378"
+		}
+	},
+	{
+		"stop_id": "30154",
+		"map_id": "40790",
+		"station_name": "Monroe",
+		"station_descriptive_name": "Monroe (Blue Line)",
+		"ada": false,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.880703",
+			"longitude": "-87.629378"
+		}
+	},
+	{
+		"stop_id": "30211",
+		"map_id": "41090",
+		"station_name": "Monroe",
+		"station_descriptive_name": "Monroe (Red Line)",
+		"ada": false,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.880745",
+			"longitude": "-87.627696"
+		}
+	},
+	{
+		"stop_id": "30212",
+		"map_id": "41090",
+		"station_name": "Monroe",
+		"station_descriptive_name": "Monroe (Red Line)",
+		"ada": false,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.880745",
+			"longitude": "-87.627696"
+		}
+	},
+	{
+		"stop_id": "30259",
+		"map_id": "41330",
+		"station_name": "Montrose",
+		"station_descriptive_name": "Montrose (Blue Line)",
+		"ada": false,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.961539",
+			"longitude": "-87.743574"
+		}
+	},
+	{
+		"stop_id": "30260",
+		"map_id": "41330",
+		"station_name": "Montrose",
+		"station_descriptive_name": "Montrose (Blue Line)",
+		"ada": false,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.961539",
+			"longitude": "-87.743574"
+		}
+	},
+	{
+		"stop_id": "30287",
+		"map_id": "41500",
+		"station_name": "Montrose",
+		"station_descriptive_name": "Montrose (Brown Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": true,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.961756",
+			"longitude": "-87.675047"
+		}
+	},
+	{
+		"stop_id": "30288",
+		"map_id": "41500",
+		"station_name": "Montrose",
+		"station_descriptive_name": "Montrose (Brown Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": true,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.961756",
+			"longitude": "-87.675047"
+		}
+	},
+	{
+		"stop_id": "30295",
+		"map_id": "41510",
+		"station_name": "Morgan",
+		"station_descriptive_name": "Morgan (Green & Pink lines)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": true,
+		"o": false,
+		"location": {
+			"latitude": "41.885586",
+			"longitude": "-87.652193"
+		}
+	},
+	{
+		"stop_id": "30296",
+		"map_id": "41510",
+		"station_name": "Morgan",
+		"station_descriptive_name": "Morgan (Green & Pink lines)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": true,
+		"o": false,
+		"location": {
+			"latitude": "41.885586",
+			"longitude": "-87.652193"
+		}
+	},
+	{
+		"stop_id": "30020",
+		"map_id": "40100",
+		"station_name": "Morse",
+		"station_descriptive_name": "Morse (Red Line)",
+		"ada": false,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "42.008362",
+			"longitude": "-87.665909"
+		}
+	},
+	{
+		"stop_id": "30021",
+		"map_id": "40100",
+		"station_name": "Morse",
+		"station_descriptive_name": "Morse (Red Line)",
+		"ada": false,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "42.008362",
+			"longitude": "-87.665909"
+		}
+	},
+	{
+		"stop_id": "30125",
+		"map_id": "40650",
+		"station_name": "North/Clybourn",
+		"station_descriptive_name": "North/Clybourn (Red Line)",
+		"ada": false,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.910655",
+			"longitude": "-87.649177"
+		}
+	},
+	{
+		"stop_id": "30126",
+		"map_id": "40650",
+		"station_name": "North/Clybourn",
+		"station_descriptive_name": "North/Clybourn (Red Line)",
+		"ada": false,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.910655",
+			"longitude": "-87.649177"
+		}
+	},
+	{
+		"stop_id": "30078",
+		"map_id": "40400",
+		"station_name": "Noyes",
+		"station_descriptive_name": "Noyes (Purple Line)",
+		"ada": false,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": true,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "42.058282",
+			"longitude": "-87.683337"
+		}
+	},
+	{
+		"stop_id": "30079",
+		"map_id": "40400",
+		"station_name": "Noyes",
+		"station_descriptive_name": "Noyes (Purple Line)",
+		"ada": false,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": true,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "42.058282",
+			"longitude": "-87.683337"
+		}
+	},
+	{
+		"stop_id": "30171",
+		"map_id": "40890",
+		"station_name": "O'Hare",
+		"station_descriptive_name": "O'Hare (Blue Line)",
+		"ada": true,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.97766526",
+			"longitude": "-87.90422307"
+		}
+	},
+	{
+		"stop_id": "30172",
+		"map_id": "40890",
+		"station_name": "O'Hare",
+		"station_descriptive_name": "O'Hare (Blue Line)",
+		"ada": true,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.97766526",
+			"longitude": "-87.90422307"
+		}
+	},
+	{
+		"stop_id": "30034",
+		"map_id": "40180",
+		"station_name": "Oak Park",
+		"station_descriptive_name": "Oak Park (Blue Line)",
+		"ada": false,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.872108",
+			"longitude": "-87.791602"
+		}
+	},
+	{
+		"stop_id": "30035",
+		"map_id": "40180",
+		"station_name": "Oak Park",
+		"station_descriptive_name": "Oak Park (Blue Line)",
+		"ada": false,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.872108",
+			"longitude": "-87.791602"
+		}
+	},
+	{
+		"stop_id": "30263",
+		"map_id": "41350",
+		"station_name": "Oak Park",
+		"station_descriptive_name": "Oak Park (Green Line)",
+		"ada": false,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.886988",
+			"longitude": "-87.793783"
+		}
+	},
+	{
+		"stop_id": "30264",
+		"map_id": "41350",
+		"station_name": "Oak Park",
+		"station_descriptive_name": "Oak Park (Green Line)",
+		"ada": false,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.886988",
+			"longitude": "-87.793783"
+		}
+	},
+	{
+		"stop_id": "30297",
+		"map_id": "41680",
+		"station_name": "Oakton-Skokie",
+		"station_descriptive_name": "Oakton-Skokie (Yellow Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": true,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "42.02624348",
+			"longitude": "-87.74722084"
+		}
+	},
+	{
+		"stop_id": "30298",
+		"map_id": "41680",
+		"station_name": "Oakton-Skokie",
+		"station_descriptive_name": "Oakton-Skokie (Yellow Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": true,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "42.02624348",
+			"longitude": "-87.74722084"
+		}
+	},
+	{
+		"stop_id": "30253",
+		"map_id": "41310",
+		"station_name": "Paulina",
+		"station_descriptive_name": "Paulina (Brown Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": true,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.943623",
+			"longitude": "-87.670907"
+		}
+	},
+	{
+		"stop_id": "30254",
+		"map_id": "41310",
+		"station_name": "Paulina",
+		"station_descriptive_name": "Paulina (Brown Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": true,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.943623",
+			"longitude": "-87.670907"
+		}
+	},
+	{
+		"stop_id": "30199",
+		"map_id": "41030",
+		"station_name": "Polk",
+		"station_descriptive_name": "Polk (Pink Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": true,
+		"o": false,
+		"location": {
+			"latitude": "41.871551",
+			"longitude": "-87.66953"
+		}
+	},
+	{
+		"stop_id": "30200",
+		"map_id": "41030",
+		"station_name": "Polk",
+		"station_descriptive_name": "Polk (Pink Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": true,
+		"o": false,
+		"location": {
+			"latitude": "41.871551",
+			"longitude": "-87.66953"
+		}
+	},
+	{
+		"stop_id": "30179",
+		"map_id": "40920",
+		"station_name": "Pulaski",
+		"station_descriptive_name": "Pulaski (Blue Line)",
+		"ada": false,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.873797",
+			"longitude": "-87.725663"
+		}
+	},
+	{
+		"stop_id": "30180",
+		"map_id": "40920",
+		"station_name": "Pulaski",
+		"station_descriptive_name": "Pulaski (Blue Line)",
+		"ada": false,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.873797",
+			"longitude": "-87.725663"
+		}
+	},
+	{
+		"stop_id": "30005",
+		"map_id": "40030",
+		"station_name": "Pulaski",
+		"station_descriptive_name": "Pulaski (Green Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.885412",
+			"longitude": "-87.725404"
+		}
+	},
+	{
+		"stop_id": "30006",
+		"map_id": "40030",
+		"station_name": "Pulaski",
+		"station_descriptive_name": "Pulaski (Green Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.885412",
+			"longitude": "-87.725404"
+		}
+	},
+	{
+		"stop_id": "30185",
+		"map_id": "40960",
+		"station_name": "Pulaski",
+		"station_descriptive_name": "Pulaski (Orange Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": true,
+		"location": {
+			"latitude": "41.799756",
+			"longitude": "-87.724493"
+		}
+	},
+	{
+		"stop_id": "30186",
+		"map_id": "40960",
+		"station_name": "Pulaski",
+		"station_descriptive_name": "Pulaski (Orange Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": true,
+		"location": {
+			"latitude": "41.799756",
+			"longitude": "-87.724493"
+		}
+	},
+	{
+		"stop_id": "30028",
+		"map_id": "40150",
+		"station_name": "Pulaski",
+		"station_descriptive_name": "Pulaski (Pink Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": true,
+		"o": false,
+		"location": {
+			"latitude": "41.853732",
+			"longitude": "-87.724311"
+		}
+	},
+	{
+		"stop_id": "30029",
+		"map_id": "40150",
+		"station_name": "Pulaski",
+		"station_descriptive_name": "Pulaski (Pink Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": true,
+		"o": false,
+		"location": {
+			"latitude": "41.853732",
+			"longitude": "-87.724311"
+		}
+	},
+	{
+		"stop_id": "30007",
+		"map_id": "40040",
+		"station_name": "Quincy/Wells",
+		"station_descriptive_name": "Quincy/Wells (Brown, Orange, Purple & Pink lines)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": true,
+		"pexp": false,
+		"y": false,
+		"pnk": true,
+		"o": true,
+		"location": {
+			"latitude": "41.878723",
+			"longitude": "-87.63374"
+		}
+	},
+	{
+		"stop_id": "30008",
+		"map_id": "40040",
+		"station_name": "Quincy/Wells",
+		"station_descriptive_name": "Quincy/Wells (Brown, Orange, Purple & Pink lines)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": true,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.878723",
+			"longitude": "-87.63374"
+		}
+	},
+	{
+		"stop_id": "30092",
+		"map_id": "40470",
+		"station_name": "Racine",
+		"station_descriptive_name": "Racine (Blue Line)",
+		"ada": false,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.87592",
+			"longitude": "-87.659458"
+		}
+	},
+	{
+		"stop_id": "30093",
+		"map_id": "40470",
+		"station_name": "Racine",
+		"station_descriptive_name": "Racine (Blue Line)",
+		"ada": false,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.87592",
+			"longitude": "-87.659458"
+		}
+	},
+	{
+		"stop_id": "30119",
+		"map_id": "40610",
+		"station_name": "Ridgeland",
+		"station_descriptive_name": "Ridgeland (Green Line)",
+		"ada": false,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.887159",
+			"longitude": "-87.783661"
+		}
+	},
+	{
+		"stop_id": "30120",
+		"map_id": "40610",
+		"station_name": "Ridgeland",
+		"station_descriptive_name": "Ridgeland (Green Line)",
+		"ada": false,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.887159",
+			"longitude": "-87.783661"
+		}
+	},
+	{
+		"stop_id": "30195",
+		"map_id": "41010",
+		"station_name": "Rockwell",
+		"station_descriptive_name": "Rockwell (Brown Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": true,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.966115",
+			"longitude": "-87.6941"
+		}
+	},
+	{
+		"stop_id": "30196",
+		"map_id": "41010",
+		"station_name": "Rockwell",
+		"station_descriptive_name": "Rockwell (Brown Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": true,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.966115",
+			"longitude": "-87.6941"
+		}
+	},
+	{
+		"stop_id": "30080",
+		"map_id": "41400",
+		"station_name": "Roosevelt",
+		"station_descriptive_name": "Roosevelt (Red, Orange & Green lines)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": true,
+		"location": {
+			"latitude": "41.867405",
+			"longitude": "-87.62659"
+		}
+	},
+	{
+		"stop_id": "30081",
+		"map_id": "41400",
+		"station_name": "Roosevelt",
+		"station_descriptive_name": "Roosevelt (Red, Orange & Green lines)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": true,
+		"location": {
+			"latitude": "41.867405",
+			"longitude": "-87.62659"
+		}
+	},
+	{
+		"stop_id": "30269",
+		"map_id": "41400",
+		"station_name": "Roosevelt",
+		"station_descriptive_name": "Roosevelt (Red, Orange & Green lines)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.867368",
+			"longitude": "-87.627402"
+		}
+	},
+	{
+		"stop_id": "30270",
+		"map_id": "41400",
+		"station_name": "Roosevelt",
+		"station_descriptive_name": "Roosevelt (Red, Orange & Green lines)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.867368",
+			"longitude": "-87.627402"
+		}
+	},
+	{
+		"stop_id": "30159",
+		"map_id": "40820",
+		"station_name": "Rosemont",
+		"station_descriptive_name": "Rosemont (Blue Line)",
+		"ada": true,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.983507",
+			"longitude": "-87.859388"
+		}
+	},
+	{
+		"stop_id": "30160",
+		"map_id": "40820",
+		"station_name": "Rosemont",
+		"station_descriptive_name": "Rosemont (Blue Line)",
+		"ada": true,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.983507",
+			"longitude": "-87.859388"
+		}
+	},
+	{
+		"stop_id": "30155",
+		"map_id": "40800",
+		"station_name": "Sedgwick",
+		"station_descriptive_name": "Sedgwick (Brown & Purple lines)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": true,
+		"p": true,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.910409",
+			"longitude": "-87.639302"
+		}
+	},
+	{
+		"stop_id": "30156",
+		"map_id": "40800",
+		"station_name": "Sedgwick",
+		"station_descriptive_name": "Sedgwick (Brown & Purple lines)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": true,
+		"p": true,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.910409",
+			"longitude": "-87.639302"
+		}
+	},
+	{
+		"stop_id": "30016",
+		"map_id": "40080",
+		"station_name": "Sheridan",
+		"station_descriptive_name": "Sheridan (Red Line)",
+		"ada": false,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.953775",
+			"longitude": "-87.654929"
+		}
+	},
+	{
+		"stop_id": "30017",
+		"map_id": "40080",
+		"station_name": "Sheridan",
+		"station_descriptive_name": "Sheridan (Red Line)",
+		"ada": false,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.953775",
+			"longitude": "-87.654929"
+		}
+	},
+	{
+		"stop_id": "30293",
+		"map_id": "40080",
+		"station_name": "Sheridan",
+		"station_descriptive_name": "Sheridan (Red Line)",
+		"ada": false,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.953775",
+			"longitude": "-87.654929"
+		}
+	},
+	{
+		"stop_id": "30294",
+		"map_id": "40080",
+		"station_name": "Sheridan",
+		"station_descriptive_name": "Sheridan (Red Line)",
+		"ada": false,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.953775",
+			"longitude": "-87.654929"
+		}
+	},
+	{
+		"stop_id": "30163",
+		"map_id": "40840",
+		"station_name": "South Boulevard",
+		"station_descriptive_name": "South Boulevard (Purple Line)",
+		"ada": false,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": true,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "42.027612",
+			"longitude": "-87.678329"
+		}
+	},
+	{
+		"stop_id": "30164",
+		"map_id": "40840",
+		"station_name": "South Boulevard",
+		"station_descriptive_name": "South Boulevard (Purple Line)",
+		"ada": false,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": true,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "42.027612",
+			"longitude": "-87.678329"
+		}
+	},
+	{
+		"stop_id": "30070",
+		"map_id": "40360",
+		"station_name": "Southport",
+		"station_descriptive_name": "Southport (Brown Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": true,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.943744",
+			"longitude": "-87.663619"
+		}
+	},
+	{
+		"stop_id": "30071",
+		"map_id": "40360",
+		"station_name": "Southport",
+		"station_descriptive_name": "Southport (Brown Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": true,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.943744",
+			"longitude": "-87.663619"
+		}
+	},
+	{
+		"stop_id": "30036",
+		"map_id": "40190",
+		"station_name": "Sox-35th",
+		"station_descriptive_name": "Sox-35th (Red Line)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.831191",
+			"longitude": "-87.630636"
+		}
+	},
+	{
+		"stop_id": "30037",
+		"map_id": "40190",
+		"station_name": "Sox-35th",
+		"station_descriptive_name": "Sox-35th (Red Line)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.831191",
+			"longitude": "-87.630636"
+		}
+	},
+	{
+		"stop_id": "30050",
+		"map_id": "40260",
+		"station_name": "State/Lake",
+		"station_descriptive_name": "State/Lake (Brown, Green, Orange, Pink & Purple lines)",
+		"ada": false,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": true,
+		"pexp": false,
+		"y": false,
+		"pnk": true,
+		"o": true,
+		"location": {
+			"latitude": "41.88574",
+			"longitude": "-87.627835"
+		}
+	},
+	{
+		"stop_id": "30051",
+		"map_id": "40260",
+		"station_name": "State/Lake",
+		"station_descriptive_name": "State/Lake (Brown, Green, Orange, Pink & Purple lines)",
+		"ada": false,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": true,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.88574",
+			"longitude": "-87.627835"
+		}
+	},
+	{
+		"stop_id": "30169",
+		"map_id": "40880",
+		"station_name": "Thorndale",
+		"station_descriptive_name": "Thorndale (Red Line)",
+		"ada": false,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.990259",
+			"longitude": "-87.659076"
+		}
+	},
+	{
+		"stop_id": "30170",
+		"map_id": "40880",
+		"station_name": "Thorndale",
+		"station_descriptive_name": "Thorndale (Red Line)",
+		"ada": false,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.990259",
+			"longitude": "-87.659076"
+		}
+	},
+	{
+		"stop_id": "30068",
+		"map_id": "40350",
+		"station_name": "UIC-Halsted",
+		"station_descriptive_name": "UIC-Halsted (Blue Line)",
+		"ada": true,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.875474",
+			"longitude": "-87.649707"
+		}
+	},
+	{
+		"stop_id": "30069",
+		"map_id": "40350",
+		"station_name": "UIC-Halsted",
+		"station_descriptive_name": "UIC-Halsted (Blue Line)",
+		"ada": true,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.875474",
+			"longitude": "-87.649707"
+		}
+	},
+	{
+		"stop_id": "30072",
+		"map_id": "40370",
+		"station_name": "Washington",
+		"station_descriptive_name": "Washington (Blue Line)",
+		"ada": false,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.883164",
+			"longitude": "-87.62944"
+		}
+	},
+	{
+		"stop_id": "30073",
+		"map_id": "40370",
+		"station_name": "Washington",
+		"station_descriptive_name": "Washington (Blue Line)",
+		"ada": false,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.883164",
+			"longitude": "-87.62944"
+		}
+	},
+	{
+		"stop_id": "30383",
+		"map_id": "41700",
+		"station_name": "Washington/Wabash",
+		"station_descriptive_name": "Washington/Wabash (Brown, Green, Orange, Purple & Pink lines)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": true,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.88322",
+			"longitude": "-87.626189"
+		}
+	},
+	{
+		"stop_id": "30384",
+		"map_id": "41700",
+		"station_name": "Washington/Wabash",
+		"station_descriptive_name": "Washington/Wabash (Brown, Green, Orange, Purple & Pink lines)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": true,
+		"brn": false,
+		"p": true,
+		"pexp": false,
+		"y": false,
+		"pnk": true,
+		"o": true,
+		"location": {
+			"latitude": "41.88322",
+			"longitude": "-87.626189"
+		}
+	},
+	{
+		"stop_id": "30141",
+		"map_id": "40730",
+		"station_name": "Washington/Wells",
+		"station_descriptive_name": "Washington/Wells (Brown, Orange, Purple & Pink lines)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": true,
+		"pexp": false,
+		"y": false,
+		"pnk": true,
+		"o": true,
+		"location": {
+			"latitude": "41.882695",
+			"longitude": "-87.63378"
+		}
+	},
+	{
+		"stop_id": "30142",
+		"map_id": "40730",
+		"station_name": "Washington/Wells",
+		"station_descriptive_name": "Washington/Wells (Brown, Orange, Purple & Pink lines)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": true,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.882695",
+			"longitude": "-87.63378"
+		}
+	},
+	{
+		"stop_id": "30231",
+		"map_id": "41210",
+		"station_name": "Wellington",
+		"station_descriptive_name": "Wellington (Brown & Purple lines)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": true,
+		"p": true,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.936033",
+			"longitude": "-87.653266"
+		}
+	},
+	{
+		"stop_id": "30232",
+		"map_id": "41210",
+		"station_name": "Wellington",
+		"station_descriptive_name": "Wellington (Brown & Purple lines)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": true,
+		"p": true,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.936033",
+			"longitude": "-87.653266"
+		}
+	},
+	{
+		"stop_id": "30042",
+		"map_id": "40220",
+		"station_name": "Western",
+		"station_descriptive_name": "Western (Blue Line - Forest Park Branch)",
+		"ada": false,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.875478",
+			"longitude": "-87.688436"
+		}
+	},
+	{
+		"stop_id": "30043",
+		"map_id": "40220",
+		"station_name": "Western",
+		"station_descriptive_name": "Western (Blue Line - Forest Park Branch)",
+		"ada": false,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.875478",
+			"longitude": "-87.688436"
+		}
+	},
+	{
+		"stop_id": "30129",
+		"map_id": "40670",
+		"station_name": "Western",
+		"station_descriptive_name": "Western (Blue Line - O'Hare Branch)",
+		"ada": true,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.916157",
+			"longitude": "-87.687364"
+		}
+	},
+	{
+		"stop_id": "30130",
+		"map_id": "40670",
+		"station_name": "Western",
+		"station_descriptive_name": "Western (Blue Line - O'Hare Branch)",
+		"ada": true,
+		"red": false,
+		"blue": true,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.916157",
+			"longitude": "-87.687364"
+		}
+	},
+	{
+		"stop_id": "30283",
+		"map_id": "41480",
+		"station_name": "Western",
+		"station_descriptive_name": "Western (Brown Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": true,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.966163",
+			"longitude": "-87.688502"
+		}
+	},
+	{
+		"stop_id": "30284",
+		"map_id": "41480",
+		"station_name": "Western",
+		"station_descriptive_name": "Western (Brown Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": true,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.966163",
+			"longitude": "-87.688502"
+		}
+	},
+	{
+		"stop_id": "30060",
+		"map_id": "40310",
+		"station_name": "Western",
+		"station_descriptive_name": "Western (Orange Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": true,
+		"location": {
+			"latitude": "41.804546",
+			"longitude": "-87.684019"
+		}
+	},
+	{
+		"stop_id": "30061",
+		"map_id": "40310",
+		"station_name": "Western",
+		"station_descriptive_name": "Western (Orange Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": true,
+		"location": {
+			"latitude": "41.804546",
+			"longitude": "-87.684019"
+		}
+	},
+	{
+		"stop_id": "30143",
+		"map_id": "40740",
+		"station_name": "Western",
+		"station_descriptive_name": "Western (Pink Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": true,
+		"o": false,
+		"location": {
+			"latitude": "41.854225",
+			"longitude": "-87.685129"
+		}
+	},
+	{
+		"stop_id": "30144",
+		"map_id": "40740",
+		"station_name": "Western",
+		"station_descriptive_name": "Western (Pink Line)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": true,
+		"o": false,
+		"location": {
+			"latitude": "41.854225",
+			"longitude": "-87.685129"
+		}
+	},
+	{
+		"stop_id": "30105",
+		"map_id": "40540",
+		"station_name": "Wilson",
+		"station_descriptive_name": "Wilson (Red & Purple lines)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.964273",
+			"longitude": "-87.657588"
+		}
+	},
+	{
+		"stop_id": "30106",
+		"map_id": "40540",
+		"station_name": "Wilson",
+		"station_descriptive_name": "Wilson (Red & Purple lines)",
+		"ada": true,
+		"red": true,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": false,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.964273",
+			"longitude": "-87.657588"
+		}
+	},
+	{
+		"stop_id": "30385",
+		"map_id": "40540",
+		"station_name": "Wilson",
+		"station_descriptive_name": "Wilson (Red & Purple lines)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": true,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.964273",
+			"longitude": "-87.657588"
+		}
+	},
+	{
+		"stop_id": "30386",
+		"map_id": "40540",
+		"station_name": "Wilson",
+		"station_descriptive_name": "Wilson (Red & Purple lines)",
+		"ada": true,
+		"red": false,
+		"blue": false,
+		"g": false,
+		"brn": false,
+		"p": true,
+		"pexp": false,
+		"y": false,
+		"pnk": false,
+		"o": false,
+		"location": {
+			"latitude": "41.964273",
+			"longitude": "-87.657588"
+		}
+	}
+]

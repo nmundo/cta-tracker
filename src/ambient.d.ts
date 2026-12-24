@@ -1,31 +1,4 @@
-type TrainTrackerResponse = {
-	ctatt: {
-		tmst: string
-		errCd: string
-		errNm: string | null
-		eta: {
-			staId: string
-			stpId: string
-			staNm: string
-			stpDe: string
-			rn: string
-			rt: 'Red' | 'Blue' | 'Brn' | 'G' | 'Org' | 'P' | 'Pink' | 'Y'
-			destSt: string
-			destNm: string
-			trDr: string
-			prdt: string
-			arrT: string
-			isApp: string
-			isSch: string
-			isDly: string
-			isFlt: string
-			flags: null
-			lat: string
-			lon: string
-			heading: string
-		}[]
-	}
-}
+type TrainTrackerResponse = { ctatt: TrainData }
 
 type TrainData = {
 	tmst: string
@@ -62,45 +35,29 @@ type StationInfo = {
 
 type LineKey = 'Red' | 'Blue' | 'Brn' | 'G' | 'Org' | 'P' | 'Pink' | 'Y' | 'Pexp'
 
-type StationLocation = {
-	latitude: string
-	longitude: string
-	human_address: string // stringified JSON
-}
+// The line columns of the city's station list.
+type LineFlag = 'red' | 'blue' | 'g' | 'brn' | 'p' | 'pexp' | 'y' | 'pnk' | 'o'
 
+// One stop (a platform direction) from the city's station list.
 type StationApiResponse = {
 	stop_id: string
-	direction_id: string
-	stop_name: string
+	map_id: string
 	station_name: string
 	station_descriptive_name: string
-	map_id: string
 	ada: boolean
-	red: boolean
-	blue: boolean
-	g: boolean
-	brn: boolean
-	p: boolean
-	pexp: boolean
-	y: boolean
-	pnk: boolean
-	o: boolean
-	location: StationLocation
-	[key: string]: unknown
-}
+	location: { latitude: string; longitude: string }
+} & Record<LineFlag, boolean>
 
 type StationStop = {
-	stop_id: string
-	direction_id: string
-	stop_name: string
+	map_id: string
 	station_name: string
 	station_descriptive_name: string
-	branches: string
-	map_id: string
-	ada: boolean
-	lines: Set<LineKey>
+	// The part of the descriptive name in parentheses, like "Blue Line - O'Hare Branch".
+	branches: string | null
 	latitude: number
 	longitude: number
+	ada: boolean
+	lines: Set<LineKey>
 }
 
 type StationAlert = {

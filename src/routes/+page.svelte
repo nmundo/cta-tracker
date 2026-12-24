@@ -180,12 +180,6 @@
 		const mins = Math.round((time.getTime() - now) / 1000 / 60)
 		return mins
 	}
-
-	const getCardinal = (deg: number) => {
-		if (deg == null || isNaN(deg)) return ''
-		const labels = ['North', 'East', 'South', 'West']
-		return labels[Math.round(deg / 90) % 4]
-	}
 </script>
 
 <div class="container mx-auto space-y-6 p-4">
@@ -339,7 +333,7 @@
 						<ul class="list" in:fly|global={{ y: -25, duration: 450, delay: 100, easing: backOut }}>
 							<!-- Key by the train (run + line + platform), not its arrival time: the CTA revises
 							     arrT on most refreshes, and a changed key would rebuild and re-animate every row. -->
-							{#each trainData.eta as { destNm, arrT, rt, rn, stpId, heading }, i (rn + rt + stpId)}
+							{#each trainData.eta as { destNm, arrT, rt, rn, stpId }, i (rn + rt + stpId)}
 								{@const timeDelta = calcTimeDelta(arrT)}
 								{@const timeLabel = timeDelta <= 0 ? 'Now' : `${timeDelta} min`}
 								<li
@@ -354,12 +348,6 @@
 									<div class="flex flex-grow items-center justify-between">
 										<div>
 											<div class="font-semibold">{destNm}</div>
-											{#if heading !== null && false}
-												<!-- TODO: fix heading display -->
-												<div class="arrival-subtitle secondary-text text-sm">
-													{getCardinal(Number(heading))}bound
-												</div>
-											{/if}
 										</div>
 										<div class="arrival-time text-right text-lg font-semibold">
 											<!-- Only the time animates when it changes: the old value slides out as the new one slides in. -->
@@ -655,9 +643,5 @@
 		span {
 			grid-area: 1 / 1;
 		}
-	}
-	.arrival-subtitle {
-		opacity: 0.7;
-		margin-top: 0.15rem;
 	}
 </style>
