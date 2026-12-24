@@ -75,6 +75,8 @@ body {
 	background-color: var(--bg);
 	color: var(--text);
 	min-height: 100dvh;
+	display: flex;
+	flex-direction: column;
 	-webkit-font-smoothing: antialiased;
 	/* The page runs edge to edge (viewport-fit=cover); keep content clear of the notch and home bar. */
 	padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom)
