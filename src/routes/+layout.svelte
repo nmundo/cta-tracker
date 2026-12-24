@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { injectSpeedInsights } from '@vercel/speed-insights/sveltekit-next'
+	import { injectSpeedInsights } from '@vercel/speed-insights/sveltekit'
 	import '../app.css'
 	import favicon from '#lib/assets/favicon.svg'
 	import Footer from '#lib/components/Footer.svelte'
