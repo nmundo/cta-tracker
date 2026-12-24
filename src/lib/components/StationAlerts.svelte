@@ -1,5 +1,6 @@
 <script lang="ts">
-	import { fly } from 'svelte/transition'
+	import { prefersReducedMotion } from 'svelte/motion'
+	import { fly } from '#lib/motion.ts'
 	import { cubicOut } from 'svelte/easing'
 
 	const {
@@ -14,6 +15,40 @@
 		// Train Tracker doesn't know the station.
 		noTracking: boolean
 	} = $props()
+
+	// <details> hides its content the moment it closes, and not every browser can delay that from
+	// CSS. So play the closing animation first, then close. A click midway reverses from there.
+	const toggle = (e: MouseEvent & { currentTarget: HTMLElement }) => {
+		const details = e.currentTarget.closest('details')
+		const reveal = details?.querySelector<HTMLElement>('.alert-reveal')
+		if (!details || !reveal || prefersReducedMotion.current) return
+		e.preventDefault()
+
+		const closing = details.open && !details.classList.contains('closing')
+		const from = details.open
+			? { height: `${reveal.offsetHeight}px`, opacity: getComputedStyle(reveal).opacity }
+			: { height: '0px', opacity: '0' }
+		reveal.getAnimations().forEach((animation) => animation.cancel())
+		details.open = true
+		details.classList.toggle('closing', closing)
+		const to = closing
+			? { height: '0px', opacity: '0' }
+			: { height: `${reveal.offsetHeight}px`, opacity: '1' }
+
+		const animation = reveal.animate([from, to], {
+			duration: 300,
+			easing: 'cubic-bezier(0.33, 1, 0.68, 1)',
+			fill: 'forwards'
+		})
+		animation.onfinish = () => {
+			if (closing) {
+				details.open = false
+				details.classList.remove('closing')
+			}
+			// Back to automatic height, so the text can rewrap.
+			animation.cancel()
+		}
+	}
 </script>
 
 {#snippet alertLink(url: string | null)}
@@ -46,14 +81,16 @@
 		{#each alerts as alert (alert.id)}
 			<li in:fly={{ y: -8, duration: 300, easing: cubicOut }}>
 				<details class="glass-alert">
-					<summary>
+					<summary onclick={toggle}>
 						<span class="alert-icon" aria-hidden="true">!</span>
 						<span class="alert-headline">{alert.headline}</span>
 						<span class="alert-chevron" aria-hidden="true"></span>
 					</summary>
-					<div class="alert-details">
-						<p class="alert-body">{alert.description}</p>
-						{@render alertLink(alert.url)}
+					<div class="alert-reveal">
+						<div class="alert-details">
+							<p class="alert-body">{alert.description}</p>
+							{@render alertLink(alert.url)}
+						</div>
 					</div>
 				</details>
 			</li>
@@ -191,10 +228,19 @@
 		border-bottom: 2px solid currentColor;
 		opacity: 0.5;
 		transform: rotate(-45deg);
-		transition: transform 0.25s ease;
+		transition: transform 0.3s cubic-bezier(0.33, 1, 0.68, 1);
 	}
-	details[open] .alert-chevron {
+	details[open]:not(:global(.closing)) .alert-chevron {
 		transform: rotate(45deg);
+	}
+	/* toggle() animates this element's height. */
+	.alert-reveal {
+		overflow: hidden;
+	}
+	@media (prefers-reduced-motion: reduce) {
+		.alert-chevron {
+			transition: none;
+		}
 	}
 	.alert-details {
 		padding: 0 1.125rem 0.875rem 3.375rem;
