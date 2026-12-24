@@ -12,7 +12,8 @@ export default defineConfig({
 	plugins: [
 		tailwindcss(),
 		sveltekit({
-			adapter: adapter(),
+			// Cleveland, the closest Vercel region to Chicago's riders.
+			adapter: adapter({ regions: ['cle1'] }),
 			compilerOptions: { experimental: { async: true } },
 			experimental: { remoteFunctions: true },
 			inspector: true,

@@ -19,13 +19,13 @@ CI runs lint, check, test and build on every pull request. Use pnpm only; don't 
 
 - `src/routes/trains.remote.ts`: remote functions, the only code that calls the CTA. They run on the server.
   - `getStations()`: the saved station list. Uses `prerender()`, so it is built into the page
-  - `getTrainTimes(mapId)`: live arrivals from Train Tracker
-  - `getAlerts()`: active rail alerts
+  - `getTrainTimes(mapId)`: live arrivals from Train Tracker, cached for 30 seconds
+  - `getAlerts()`: active rail alerts, cached for 15 minutes
 - `src/routes/+page.svelte`: the page, prerendered (see `+page.ts`). Connects the state below to the components and runs the refresh timers.
 - `src/lib/arrivals.svelte.ts`: `Arrivals`, the selected station and its live arrivals, including races and failed refreshes.
 - `src/lib/favorites.svelte.ts`: `Favorites`, the saved stations.
 - `src/lib/components/`: `FavoritesPanel`, `StationAlerts`, `ArrivalsList`, `SearchBar` and smaller pieces.
-- `src/lib/server/`: server-only logic. `ctaFetch.ts` makes every CTA request, `ctaAlerts.ts` parses alerts and `stations.ts` groups stops into stations.
+- `src/lib/server/`: server-only logic. `ctaFetch.ts` makes every CTA request, `cached.ts` limits how often, `ctaAlerts.ts` parses alerts and `stations.ts` groups stops into stations.
 - `src/lib/alerts.ts`: decides which alerts apply to a station.
 - `src/lib/geo.ts`: finds the nearest station.
 - `src/lib/constants.ts`: `LINES`, the name and color of each line.
@@ -48,7 +48,7 @@ CI runs lint, check, test and build on every pull request. Use pnpm only; don't 
 ## Gotchas
 
 - Remote functions and async components are experimental Svelte features, enabled in `vite.config.ts`.
-- Remote queries are cached per argument. Call `.refresh()` for live data.
+- Remote queries are cached per argument. Call `.refresh()` to ask the server again; it may answer from its own short cache.
 - In production the app lives at `/cta-tracker/` on Vercel. `vercel.json` redirects `/` there.
 - Stay on TypeScript 6 until `typescript-eslint` supports 7.
 - `TRAIN_API_KEY` goes in `.env` (see `.env.example`) and must stay on the server.
