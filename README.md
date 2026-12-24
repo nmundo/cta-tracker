@@ -2,6 +2,17 @@
 
 Basic side project to get familiar with Svelte. Simple app for checking upcoming trains at a station using the CTA API.
 
+### Development
+
+Uses [pnpm](https://pnpm.io). Set `TRAIN_API_KEY` in `.env` to a CTA Train Tracker API key, then:
+
+```sh
+pnpm install
+pnpm dev
+pnpm lint
+pnpm check
+```
+
 ### To Do List
 
 #### Fixes

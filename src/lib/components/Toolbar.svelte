@@ -1,12 +1,17 @@
 <script lang="ts">
 	import Spinner from './Spinner.svelte'
 
-	const { isFav, loading, toggleFav, refresh } = $props<{
+	const {
+		isFav,
+		loading,
+		toggleFav,
+		refresh
+	}: {
 		isFav: boolean
 		loading: boolean
 		toggleFav: () => void
 		refresh: () => void
-	}>()
+	} = $props()
 </script>
 
 <div id="container">

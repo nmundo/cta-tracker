@@ -3,18 +3,6 @@
 	import { LINES } from '$lib/constants'
 
 	const { staNm, lines }: { staNm: string; lines: LineKey[] } = $props()
-
-	let previousSta = staNm
-
-	// $effect(() => {
-	// 	if (staNm !== previousSta && document.startViewTransition) {
-	// 		document.startViewTransition(() => {
-	// 			previousSta = staNm
-	// 		})
-	// 	} else {
-	// 		previousSta = staNm
-	// 	}
-	// })
 </script>
 
 <div class="container" in:fly={{ y: -15, duration: 200, delay: 120 }}>
