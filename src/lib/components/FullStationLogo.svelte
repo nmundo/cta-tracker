@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { fly } from 'svelte/transition'
-	import { LINES } from '$lib/constants'
+	import { LINES } from '#lib/constants.ts'
 
 	const { staNm, lines }: { staNm: string; lines: LineKey[] } = $props()
 </script>

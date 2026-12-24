@@ -1,6 +1,6 @@
 # CTA Tracker: instructions for AI coding agents
 
-A SvelteKit 2 + Svelte 5 PWA showing live Chicago 'L' arrivals, station alerts and saved favorites. It is a side project for learning Svelte, so prefer simple solutions.
+A SvelteKit 3 + Svelte 5 PWA showing live Chicago 'L' arrivals, station alerts and saved favorites. It is a side project for learning Svelte, so prefer simple solutions.
 
 ## Commands
 
@@ -9,7 +9,7 @@ pnpm dev              # dev server on localhost:5173
 pnpm lint             # Prettier + ESLint
 pnpm check            # svelte-check
 pnpm test             # Vitest
-pnpm build            # production build (Node 22, 24 or 26; the Vercel adapter rejects Node 25)
+pnpm build            # production build (Node 22.17+, 24 or 26; the Vercel adapter rejects Node 25)
 pnpm update:stations  # refresh the saved station list, then review the diff
 ```
 
@@ -29,11 +29,15 @@ CI runs lint, check, test and build on every pull request. Use pnpm only; don't 
 - `src/lib/alerts.ts`: decides which alerts apply to a station.
 - `src/lib/geo.ts`: finds the nearest station.
 - `src/lib/constants.ts`: `LINES`, the name and color of each line.
+- `src/env.ts`: declares the environment variables. Import them from `$app/env/private`.
+- `src/lib/analytics.svelte.ts`: starts Vercel Web Analytics.
 - `src/ambient.d.ts`: global types (`StationStop`, `StationAlert`, `TrainData`, `LineKey`).
-- `src/service-worker.ts`: caches the app shell. Live data always goes to the network.
+- `src/service-worker/index.ts`: caches the app shell. Live data always goes to the network.
 
 ## Conventions
 
+- Import from `src/lib` with `#lib/`, including the file extension: `#lib/alerts.ts`. SvelteKit 3 has no `$lib`.
+- SvelteKit is configured in `vite.config.ts`. There is no `svelte.config.js`.
 - Use runes (`$state`, `$derived`, `$effect`, `$props`), not stores.
 - `map_id` identifies a station. `stop_id` identifies one platform direction. The CTA's arrivals call `map_id` `staId`.
 - Line keys match the CTA's codes ("Brn", not "Brown"). Get colors from `LINES[key].hex`.
@@ -43,9 +47,10 @@ CI runs lint, check, test and build on every pull request. Use pnpm only; don't 
 
 ## Gotchas
 
-- Remote functions and async components are experimental Svelte features, enabled in `svelte.config.js`.
+- Remote functions and async components are experimental Svelte features, enabled in `vite.config.ts`.
 - Remote queries are cached per argument. Call `.refresh()` for live data.
 - In production the app lives at `/cta-tracker/` on Vercel. `vercel.json` redirects `/` there.
+- Stay on TypeScript 6 until `typescript-eslint` supports 7.
 - `TRAIN_API_KEY` goes in `.env` (see `.env.example`) and must stay on the server.
 - Favorites are in `localStorage['favorites']` as `StationInfo[]`. They load after mount so hydration matches.
 - Western and Harlem are each the name of two Blue Line stations, so never identify a station by name and line alone.

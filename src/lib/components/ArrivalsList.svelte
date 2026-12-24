@@ -2,7 +2,7 @@
 	import { flip } from 'svelte/animate'
 	import { backOut, cubicOut } from 'svelte/easing'
 	import { fade, fly } from 'svelte/transition'
-	import { LINES } from '$lib/constants'
+	import { LINES } from '#lib/constants.ts'
 
 	const { arrivals, now }: { arrivals: Arrival[]; now: number } = $props()
 
@@ -14,8 +14,8 @@
 	<!-- Key by the train (run + line + platform), not its arrival time: the CTA revises
 	     arrT on most refreshes, and a changed key would rebuild and re-animate every row. -->
 	{#each arrivals as { destNm, arrT, rt, rn, stpId }, i (rn + rt + stpId)}
-		{@const minutes = minutesUntil(arrT)}
-		{@const timeLabel = minutes <= 0 ? 'Now' : `${minutes} min`}
+		{const minutes = $derived(minutesUntil(arrT))}
+		{const timeLabel = $derived(minutes <= 0 ? 'Now' : `${minutes} min`)}
 		<li
 			class="list-row"
 			in:fly={{ y: 20, duration: 200, delay: i * 50 }}

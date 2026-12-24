@@ -1,2 +1,6 @@
 allowBuilds:
   esbuild: true
+peerDependencyRules:
+  allowedVersions:
+    # Its SvelteKit entry point doesn't support SvelteKit 3, so src/lib/analytics.svelte.ts replaces it.
+    '@vercel/analytics>@sveltejs/kit': '3'
