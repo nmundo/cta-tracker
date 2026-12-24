@@ -17,11 +17,11 @@ CI runs lint, check, test and build on every pull request. Use pnpm only; don't 
 
 ## Structure
 
-- `src/routes/trains.remote.ts`: remote functions (`query()`), the only code that calls the CTA. They run on the server.
-  - `getStations()`: the saved station list
+- `src/routes/trains.remote.ts`: remote functions, the only code that calls the CTA. They run on the server.
+  - `getStations()`: the saved station list. Uses `prerender()`, so it is built into the page
   - `getTrainTimes(mapId)`: live arrivals from Train Tracker
   - `getAlerts()`: active rail alerts
-- `src/routes/+page.svelte`: the page. Connects the state below to the components and runs the refresh timers.
+- `src/routes/+page.svelte`: the page, prerendered (see `+page.ts`). Connects the state below to the components and runs the refresh timers.
 - `src/lib/arrivals.svelte.ts`: `Arrivals`, the selected station and its live arrivals, including races and failed refreshes.
 - `src/lib/favorites.svelte.ts`: `Favorites`, the saved stations.
 - `src/lib/components/`: `FavoritesPanel`, `StationAlerts`, `ArrivalsList`, `SearchBar` and smaller pieces.
@@ -32,7 +32,7 @@ CI runs lint, check, test and build on every pull request. Use pnpm only; don't 
 - `src/env.ts`: declares the environment variables. Import them from `$app/env/private`.
 - `src/lib/analytics.svelte.ts`: starts Vercel Web Analytics.
 - `src/ambient.d.ts`: global types (`StationStop`, `StationAlert`, `TrainData`, `LineKey`).
-- `src/service-worker/index.ts`: caches the app shell. Live data always goes to the network.
+- `src/service-worker/index.ts`: serves the page and assets from the cache first, so a deploy shows up one visit later. Live data always goes to the network.
 
 ## Conventions
 

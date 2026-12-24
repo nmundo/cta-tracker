@@ -14,9 +14,7 @@ sw.addEventListener('install', (event) => {
 	event.waitUntil(
 		(async () => {
 			const cache = await caches.open(CACHE)
-			await cache.addAll([...ASSETS])
-			// Best effort: the page is server-rendered, so it can't be precached if offline at install.
-			await cache.add(APP_SHELL).catch(() => {})
+			await cache.addAll([APP_SHELL, ...ASSETS])
 			await sw.skipWaiting()
 		})()
 	)
@@ -48,27 +46,17 @@ sw.addEventListener('fetch', (event) => {
 		return
 	}
 
-	// Page loads: network first so arrivals are fresh, fall back to the cached shell offline.
-	if (request.mode === 'navigate') {
-		event.respondWith(
-			(async () => {
-				const cache = await caches.open(CACHE)
-				try {
-					const response = await fetch(request)
-					if (response.ok && url.pathname === APP_SHELL)
-						await cache.put(APP_SHELL, response.clone())
-					return response
-				} catch {
-					return (await cache.match(APP_SHELL)) ?? Response.error()
-				}
-			})()
-		)
+	// The page: from the cache too, so it opens without waiting for the network. It holds no live
+	// data. After a deploy, the new worker caches the new page and the next visit shows it.
+	if (request.mode === 'navigate' && url.pathname === APP_SHELL) {
+		event.respondWith(cacheFirst(APP_SHELL))
+		return
 	}
 
 	// Everything else (remote functions with live arrivals, analytics) goes straight to the network.
 })
 
-async function cacheFirst(request: Request) {
+async function cacheFirst(request: Request | string) {
 	const cache = await caches.open(CACHE)
 	const cached = await cache.match(request)
 	if (cached) return cached

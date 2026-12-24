@@ -1,4 +1,4 @@
-import { query } from '$app/server'
+import { prerender, query } from '$app/server'
 import { error } from '@sveltejs/kit'
 import { TRAIN_API_KEY } from '$app/env/private'
 import { parseAlerts, type CtaAlertsResponse } from '#lib/server/ctaAlerts.ts'
@@ -19,7 +19,8 @@ export const getTrainTimes = query('unchecked', async (mapId: string) => {
 	return data.ctatt
 })
 
-export const getStations = query(async (): Promise<StationStop[]> => stations)
+// Built into the prerendered page, so it only changes with a deploy.
+export const getStations = prerender(async (): Promise<StationStop[]> => stations)
 
 const RAIL_ROUTES = 'Red,Blue,Brn,G,Org,P,Pink,Y'
 
