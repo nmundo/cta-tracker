@@ -4,14 +4,17 @@ Basic side project to get familiar with Svelte. Simple app for checking upcoming
 
 ### Development
 
-Uses [pnpm](https://pnpm.io). Set `TRAIN_API_KEY` in `.env` to a CTA Train Tracker API key, then:
+Uses [pnpm](https://pnpm.io). Copy `.env.example` to `.env` and add a CTA Train Tracker API key, then:
 
 ```sh
 pnpm install
 pnpm dev
 pnpm lint
 pnpm check
+pnpm test
 ```
+
+The station list is a saved copy of the city's data. Refresh it with `pnpm update:stations`.
 
 ### To Do List
 
@@ -20,7 +23,7 @@ pnpm check
 - [x] Fix search bar dark mode
 - [x] Fix search bar results not showing up when typing
 - [x] Clean up api response
-- [ ] Have station colors come from stations API not arrivals API
+- [x] Have station colors come from stations API not arrivals API
 - [x] Fix favorites icons for numbered stations
 
 #### Short Range
@@ -51,4 +54,4 @@ pnpm check
 
 - [ ] Bus stops
 - [ ] Reorder favorites
-- [ ] Service alerts
+- [x] Service alerts
