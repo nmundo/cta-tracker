@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { flip } from 'svelte/animate'
 	import StationLogo from './StationLogo.svelte'
-	import type { Favorites } from '$lib/favorites.svelte'
+	import type { Favorites } from '#lib/favorites.svelte.ts'
 
 	const { favorites, onSelect }: { favorites: Favorites; onSelect: (staId: string) => void } =
 		$props()

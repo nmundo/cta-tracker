@@ -1,17 +1,14 @@
-/// <reference types="@sveltejs/kit" />
-/// <reference no-default-lib="true"/>
-/// <reference lib="esnext" />
-/// <reference lib="webworker" />
-
-import { base, build, files, version } from '$service-worker'
-
-const sw = self as unknown as ServiceWorkerGlobalScope
+import { version } from '$app/env'
+import { assets, immutable } from '$app/manifest'
+import { resolve } from '$app/paths'
+import { self as sw } from '$app/service-worker'
 
 const CACHE = `cache-${version}`
 
-// Built JS/CSS plus everything in /static. These paths already include the base path.
-const ASSETS = new Set([...build, ...files])
-const APP_SHELL = `${base}/`
+const APP_SHELL = resolve('/')
+
+// Built JS/CSS plus everything in /static. The manifest's paths are relative to the base path.
+const ASSETS = new Set<string>([...immutable, ...assets].map(({ path }) => APP_SHELL + path))
 
 sw.addEventListener('install', (event) => {
 	event.waitUntil(

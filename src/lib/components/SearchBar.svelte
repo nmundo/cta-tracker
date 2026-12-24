@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { LINES } from '$lib/constants'
-	import { getNearestStation } from '$lib/geo'
+	import { LINES } from '#lib/constants.ts'
+	import { getNearestStation } from '#lib/geo.ts'
 
 	const {
 		data,

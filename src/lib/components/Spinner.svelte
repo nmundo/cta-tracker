@@ -13,7 +13,7 @@
 </script>
 
 <div
-	class:spinning
+	class={{ spinning }}
 	onanimationiteration={() => {
 		if (!spin) spinning = false
 	}}
