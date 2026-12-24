@@ -1,6 +1,7 @@
 <script lang="ts">
 	import '../app.css'
 	import favicon from '#lib/assets/favicon.svg'
+	import Footer from '#lib/components/Footer.svelte'
 	import { startAnalytics } from '#lib/analytics.svelte.ts'
 
 	let { children } = $props()
@@ -13,3 +14,4 @@
 </svelte:head>
 
 {@render children?.()}
+<Footer />

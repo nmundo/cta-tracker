@@ -3,10 +3,12 @@ import { sveltekit } from '@sveltejs/kit/vite'
 import tailwindcss from '@tailwindcss/vite'
 import devtoolsJson from 'vite-plugin-devtools-json'
 import { defineConfig } from 'vitest/config'
+import { appVersion } from './scripts/app-version.js'
 
 const production = process.env.NODE_ENV === 'production'
 
 export default defineConfig({
+	define: { __APP_VERSION__: JSON.stringify(appVersion()) },
 	plugins: [
 		tailwindcss(),
 		sveltekit({
