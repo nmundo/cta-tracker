@@ -98,6 +98,10 @@
 	})
 
 	const AUTO_REFRESH_MS = 60_000
+	// How long to keep showing the last arrivals when refreshes fail. Past this, most of the
+	// listed trains have left, so the list would be misleading.
+	const MAX_STALE_MS = 3 * 60_000
+	let loadedAt = 0
 
 	// Each call gets an id; only the most recent call may write results, so a slow
 	// response for a previously selected station can't overwrite the current one.
@@ -106,7 +110,6 @@
 	const loadTrains = async (id: string) => {
 		const request = ++latestRequest
 		loading = true
-		errorMsg = null
 		try {
 			// Remote queries are cached per argument, so refresh() to get live arrivals.
 			const query = getTrainTimes(id)
@@ -114,14 +117,23 @@
 			if (request !== latestRequest) return
 			trainData = query.current ?? null
 			loadedMapId = id
-			now = Date.now()
+			loadedAt = now = Date.now()
+			errorMsg = null
 		} catch {
 			if (request !== latestRequest) return
-			trainData = null
-			errorMsg = 'Could not load arrivals. Please try again.'
+			// A failed refresh keeps the arrivals already on screen, unless they're for another
+			// station or too old to trust.
+			if (id !== loadedMapId || Date.now() - loadedAt > MAX_STALE_MS) trainData = null
+			errorMsg = trainData ? 'Could not refresh arrivals.' : 'Could not load arrivals.'
 		} finally {
 			if (request === latestRequest) loading = false
 		}
+	}
+
+	const selectStation = (id: string) => {
+		// Picking the current station again doesn't change mapId, so reload it directly.
+		if (id === mapId) loadTrains(id)
+		else mapId = id
 	}
 
 	// Load the selected station, then keep it fresh while the page is visible.
@@ -129,6 +141,7 @@
 		const id = mapId
 		if (!id) return
 
+		errorMsg = null
 		untrack(() => loadTrains(id))
 
 		const interval = setInterval(() => {
@@ -196,13 +209,7 @@
 						<div class="favorites-container flex flex-nowrap space-x-3 p-2">
 							{#each favorites as { staId, staNm, lines } (staId)}
 								<div animate:flip={{ duration: 300 }}>
-									<StationLogo
-										{staNm}
-										{lines}
-										changeStation={() => {
-											mapId = staId
-										}}
-									/>
+									<StationLogo {staNm} {lines} changeStation={() => selectStation(staId)} />
 								</div>
 							{/each}
 						</div>
@@ -230,19 +237,24 @@
 		<div class="arrivals-container card">
 			<div class="mb-4 flex gap-3">
 				<div class="flex-grow">
-					<SearchBar
-						data={trainStations}
-						{closedIds}
-						onSelect={(id) => {
-							mapId = id
-						}}
-					/>
+					<SearchBar data={trainStations} {closedIds} onSelect={selectStation} />
 				</div>
 			</div>
 
 			{#if errorMsg}
-				<div class="text-error">{errorMsg}</div>
-			{:else if trainData}
+				<div class="load-error" role="alert">
+					<span class="text-error">{errorMsg}</span>
+					<button
+						type="button"
+						class="retry-btn"
+						disabled={loading}
+						onclick={() => loadTrains(mapId)}
+					>
+						Try again
+					</button>
+				</div>
+			{/if}
+			{#if trainData}
 				{#if station}
 					<div class="header" transition:fly|global={{ y: -25, duration: 450, easing: backOut }}>
 						<span
@@ -271,11 +283,16 @@
 					{#snippet alertLink(url: string | null)}
 						{#if url}
 							<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- external CTA page -->
-							<a class="alert-link" href={url} target="_blank" rel="noopener">More from the CTA ↗</a>
+							<a class="alert-link" href={url} target="_blank" rel="noopener">More from the CTA ↗</a
+							>
 						{/if}
 					{/snippet}
 					{#if closure || trainData.errCd === '103'}
-						<div class="glass-alert closed" role="status" in:fly={{ y: -8, duration: 300, easing: cubicOut }}>
+						<div
+							class="glass-alert closed"
+							role="status"
+							in:fly={{ y: -8, duration: 300, easing: cubicOut }}
+						>
 							<span class="alert-icon" aria-hidden="true">!</span>
 							<div class="alert-content">
 								{#if closure}
@@ -286,7 +303,9 @@
 								{:else}
 									<!-- 103 "Invalid mapid": Train Tracker no longer knows the station, but no closure alert says why. -->
 									<div class="alert-eyebrow">No train tracking</div>
-									<p class="alert-body">CTA Train Tracker has no arrivals for this station. It may be closed.</p>
+									<p class="alert-body">
+										CTA Train Tracker has no arrivals for this station. It may be closed.
+									</p>
 								{/if}
 							</div>
 						</div>
@@ -361,7 +380,7 @@
 				{:else if trainData.errNm}
 					<div class="text-error">Error: {trainData.errNm}</div>
 				{/if}
-			{:else}
+			{:else if !errorMsg}
 				<p class="empty-state">Search for a station or use your location to see arrivals.</p>
 			{/if}
 		</div>
@@ -556,6 +575,33 @@
 		padding: 0 1rem;
 		text-align: center;
 		color: var(--secondary-text);
+	}
+	.load-error {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 0.75rem;
+		margin-bottom: 1rem;
+		padding: 0 0.5rem;
+	}
+	.retry-btn {
+		flex: none;
+		padding: 0.375rem 0.875rem;
+		border-radius: 9999px;
+		background: var(--control-fill);
+		box-shadow: inset 0 1px 0 var(--glass-highlight);
+		color: var(--text);
+		font-size: 0.875rem;
+		font-weight: 500;
+		cursor: pointer;
+		transition: background-color 0.2s ease;
+		&:hover {
+			background: var(--control-fill-hover);
+		}
+		&:disabled {
+			cursor: default;
+			opacity: 0.5;
+		}
 	}
 	.arrivals-container {
 		min-height: 152px;
